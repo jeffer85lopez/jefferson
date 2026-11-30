@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Mi dinero — Finanzas Personales</title>
   <meta name="description" content="Organizador profesional de finanzas personales, gastos hormiga, ganancia diaria, proyectos, pagos fijos editables y alertas inteligentes 100% offline." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="theme-color" content="#F2F2F7" id="metaThemeColor" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" id="appleStatusBar" />
@@ -38,35 +39,43 @@
       --apple-teal: #30B0C7;
       --apple-pink: #FF2D55;
 
-      --bg-canvas: #F2F2F7;
-      --bg-surface: #FFFFFF;
-      --bg-surface-elevated: #FFFFFF;
-      --bg-fill-secondary: rgba(120, 120, 128, 0.12);
-      --bg-fill-tertiary: rgba(120, 120, 128, 0.08);
-      --separator: rgba(60, 60, 67, 0.12);
+      --bg-canvas: #EEF2F8;
+      --bg-canvas-grad: linear-gradient(155deg, #E5EFFD 0%, #F3F6FC 48%, #EAF6F1 100%);
+      --orb-1: var(--accent);
+      --orb-2: #10B981;
+      --orb-3: #6366F1;
+      --bg-surface: rgba(255, 255, 255, 0.56);
+      --bg-surface-elevated: rgba(255, 255, 255, 0.72);
+      --bg-fill-secondary: rgba(120, 120, 128, 0.13);
+      --bg-fill-tertiary: rgba(255, 255, 255, 0.46);
+      --separator: rgba(60, 60, 67, 0.11);
 
-      --text-primary: #000000;
-      --text-secondary: rgba(60, 60, 67, 0.68);
-      --text-tertiary: #8E8E93;
+      --text-primary: #0F172A;
+      --text-secondary: rgba(15, 23, 42, 0.68);
+      --text-tertiary: #64748B;
 
       --accent: #007AFF;
-      --accent-soft: rgba(0, 122, 255, 0.12);
-      --accent-text: #007AFF;
+      --accent-soft: rgba(0, 122, 255, 0.13);
+      --accent-text: #0066D6;
       --accent-glow: rgba(0, 122, 255, 0.42);
       --accent-contrast: #FFFFFF;
-      --positive: #28A745;
-      --positive-soft: rgba(52, 199, 89, 0.14);
-      --warning: #D97706;
-      --warning-soft: rgba(255, 149, 0, 0.15);
-      --danger: #E02424;
-      --danger-soft: rgba(255, 59, 48, 0.13);
+      --positive: #15803D;
+      --positive-soft: rgba(16, 185, 129, 0.16);
+      --warning: #B45309;
+      --warning-soft: rgba(245, 158, 11, 0.17);
+      --danger: #DC2626;
+      --danger-soft: rgba(239, 68, 68, 0.15);
 
-      --glass-bg: rgba(255, 255, 255, 0.72);
-      --glass-card-bg: rgba(255, 255, 255, 0.84);
-      --glass-border: rgba(255, 255, 255, 0.78);
-      --glass-specular: inset 0 1px 0 0 rgba(255, 255, 255, 0.92), inset 0 -0.5px 0 0 rgba(0, 0, 0, 0.06);
-      --glass-shadow: 0 10px 30px -12px rgba(0, 0, 0, 0.08);
-      --glass-blur: blur(28px) saturate(210%);
+      --glass-bg: rgba(255, 255, 255, 0.56);
+      --glass-card-bg: rgba(255, 255, 255, 0.58);
+      --glass-surface-bg: rgba(255, 255, 255, 0.52);
+      --glass-surface-strong: rgba(255, 255, 255, 0.76);
+      --glass-border: rgba(255, 255, 255, 0.82);
+      --glass-border-subtle: rgba(255, 255, 255, 0.62);
+      --glass-specular: inset 0 1px 0 0 rgba(255, 255, 255, 0.94), inset 0 -0.5px 0 0 rgba(15, 23, 42, 0.06);
+      --glass-sheen: linear-gradient(135deg, rgba(255, 255, 255, 0.52) 0%, rgba(255, 255, 255, 0.08) 48%, rgba(255, 255, 255, 0.28) 100%);
+      --glass-shadow: 0 14px 36px -14px rgba(15, 23, 42, 0.14), 0 2px 10px -3px rgba(15, 23, 42, 0.06);
+      --glass-blur: blur(28px) saturate(215%);
 
       --card-radius: var(--radius-lg);
       --card-padding: var(--space-4);
@@ -75,50 +84,157 @@
     }
 
     .dark {
-      --bg-canvas: #000000;
-      --bg-surface: #1C1C1E;
-      --bg-surface-elevated: #2C2C2E;
+      --bg-canvas: #05070D;
+      --bg-canvas-grad: radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.16), transparent 44%), radial-gradient(circle at 86% 78%, rgba(16, 185, 129, 0.13), transparent 46%), #05070D;
+      --bg-surface: rgba(26, 28, 38, 0.54);
+      --bg-surface-elevated: rgba(34, 37, 50, 0.72);
       --bg-fill-secondary: rgba(120, 120, 128, 0.24);
-      --bg-fill-tertiary: rgba(120, 120, 128, 0.16);
-      --separator: rgba(84, 84, 88, 0.38);
+      --bg-fill-tertiary: rgba(255, 255, 255, 0.06);
+      --separator: rgba(255, 255, 255, 0.12);
 
-      --text-primary: #FFFFFF;
-      --text-secondary: rgba(235, 235, 245, 0.68);
-      --text-tertiary: #8E8E93;
+      --text-primary: #F8FAFC;
+      --text-secondary: rgba(226, 232, 240, 0.74);
+      --text-tertiary: #94A3B8;
 
-      --positive: #30D158;
-      --positive-soft: rgba(48, 209, 88, 0.18);
-      --warning: #FF9F0A;
-      --warning-soft: rgba(255, 159, 10, 0.18);
-      --danger: #FF453A;
-      --danger-soft: rgba(255, 69, 58, 0.18);
+      --positive: #34D399;
+      --positive-soft: rgba(52, 211, 153, 0.18);
+      --warning: #FBBF24;
+      --warning-soft: rgba(251, 191, 36, 0.18);
+      --danger: #F87171;
+      --danger-soft: rgba(248, 113, 113, 0.18);
 
-      --glass-bg: rgba(28, 28, 30, 0.72);
-      --glass-card-bg: rgba(28, 28, 30, 0.82);
-      --glass-border: rgba(255, 255, 255, 0.14);
-      --glass-specular: inset 0 1px 0 0 rgba(255, 255, 255, 0.18), inset 0 -0.5px 0 0 rgba(0, 0, 0, 0.45);
-      --glass-shadow: 0 12px 34px -10px rgba(0, 0, 0, 0.55);
+      --glass-bg: rgba(20, 22, 32, 0.58);
+      --glass-card-bg: rgba(24, 27, 38, 0.54);
+      --glass-surface-bg: rgba(24, 27, 38, 0.48);
+      --glass-surface-strong: rgba(24, 27, 38, 0.78);
+      --glass-border: rgba(255, 255, 255, 0.18);
+      --glass-border-subtle: rgba(255, 255, 255, 0.12);
+      --glass-specular: inset 0 1px 0 0 rgba(255, 255, 255, 0.24), inset 0 -0.5px 0 0 rgba(0, 0, 0, 0.55);
+      --glass-sheen: linear-gradient(135deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.02) 50%, rgba(255, 255, 255, 0.07) 100%);
+      --glass-shadow: 0 14px 38px -10px rgba(0, 0, 0, 0.62);
     }
 
     [data-glass="subtle"] {
-      --glass-bg: rgba(255, 255, 255, 0.86);
-      --glass-card-bg: rgba(255, 255, 255, 0.94);
-      --glass-blur: blur(14px) saturate(160%);
+      --glass-bg: rgba(255, 255, 255, 0.80);
+      --glass-card-bg: rgba(255, 255, 255, 0.84);
+      --glass-surface-bg: rgba(255, 255, 255, 0.80);
+      --glass-surface-strong: rgba(255, 255, 255, 0.92);
+      --glass-blur: blur(16px) saturate(160%);
     }
     .dark[data-glass="subtle"] {
-      --glass-bg: rgba(28, 28, 30, 0.88);
-      --glass-card-bg: rgba(28, 28, 30, 0.94);
+      --glass-bg: rgba(24, 26, 34, 0.82);
+      --glass-card-bg: rgba(26, 28, 36, 0.84);
+      --glass-surface-bg: rgba(26, 28, 36, 0.80);
+      --glass-surface-strong: rgba(28, 30, 38, 0.92);
     }
     [data-glass="intense"] {
-      --glass-bg: rgba(255, 255, 255, 0.56);
-      --glass-card-bg: rgba(255, 255, 255, 0.68);
-      --glass-blur: blur(40px) saturate(250%);
+      --glass-bg: rgba(255, 255, 255, 0.38);
+      --glass-card-bg: rgba(255, 255, 255, 0.42);
+      --glass-surface-bg: rgba(255, 255, 255, 0.36);
+      --glass-surface-strong: rgba(255, 255, 255, 0.62);
+      --glass-blur: blur(42px) saturate(250%);
+      --glass-border: rgba(255, 255, 255, 0.90);
+      --glass-border-subtle: rgba(255, 255, 255, 0.72);
       --glass-specular: inset 0 1.5px 0 0 rgba(255, 255, 255, 0.98), inset 0 -1px 0 0 rgba(255, 255, 255, 0.35);
     }
     .dark[data-glass="intense"] {
-      --glass-bg: rgba(28, 28, 30, 0.56);
-      --glass-card-bg: rgba(28, 28, 30, 0.66);
-      --glass-specular: inset 0 1.5px 0 0 rgba(255, 255, 255, 0.28), inset 0 -1px 0 0 rgba(255, 255, 255, 0.08);
+      --glass-bg: rgba(20, 22, 32, 0.38);
+      --glass-card-bg: rgba(24, 27, 38, 0.38);
+      --glass-surface-bg: rgba(24, 27, 38, 0.34);
+      --glass-surface-strong: rgba(24, 27, 38, 0.66);
+      --glass-border: rgba(255, 255, 255, 0.24);
+      --glass-border-subtle: rgba(255, 255, 255, 0.16);
+      --glass-specular: inset 0 1.5px 0 0 rgba(255, 255, 255, 0.30), inset 0 -1px 0 0 rgba(255, 255, 255, 0.08);
+    }
+
+    /* 5 Estilos de Fondo (Modo Claro + Oscuro OLED) */
+    [data-bg="ocean"] {
+      --bg-canvas: #E6F4FA;
+      --bg-canvas-grad: linear-gradient(150deg, #D5F3FF 0%, #EAF3FF 48%, #DAFBF5 100%);
+      --orb-1: #06B6D4;
+      --orb-2: #0284C7;
+      --orb-3: #14B8A6;
+    }
+    .dark[data-bg="ocean"] {
+      --bg-canvas: #030914;
+      --bg-canvas-grad: radial-gradient(circle at 18% 12%, rgba(6, 182, 212, 0.24), transparent 46%), radial-gradient(circle at 84% 78%, rgba(37, 99, 235, 0.22), transparent 48%), #030914;
+      --orb-1: #06B6D4;
+      --orb-2: #2563EB;
+      --orb-3: #14B8A6;
+    }
+    [data-bg="sunset"] {
+      --bg-canvas: #FDF2EC;
+      --bg-canvas-grad: linear-gradient(150deg, #FFE6D5 0%, #FDF2F8 50%, #FEF3C7 100%);
+      --orb-1: #FB7185;
+      --orb-2: #F59E0B;
+      --orb-3: #D946EF;
+    }
+    .dark[data-bg="sunset"] {
+      --bg-canvas: #0E070C;
+      --bg-canvas-grad: radial-gradient(circle at 15% 15%, rgba(244, 63, 94, 0.22), transparent 46%), radial-gradient(circle at 85% 75%, rgba(245, 158, 11, 0.18), transparent 48%), #0E070C;
+      --orb-1: #F43F5E;
+      --orb-2: #F59E0B;
+      --orb-3: #D946EF;
+    }
+    [data-bg="emerald"] {
+      --bg-canvas: #E8F8F2;
+      --bg-canvas-grad: linear-gradient(155deg, #D3F9E8 0%, #F0FDF8 50%, #E0F2FE 100%);
+      --orb-1: #10B981;
+      --orb-2: #22C55E;
+      --orb-3: #0D9488;
+    }
+    .dark[data-bg="emerald"] {
+      --bg-canvas: #040D0A;
+      --bg-canvas-grad: radial-gradient(circle at 18% 14%, rgba(16, 185, 129, 0.24), transparent 46%), radial-gradient(circle at 82% 80%, rgba(20, 184, 166, 0.20), transparent 48%), #040D0A;
+      --orb-1: #10B981;
+      --orb-2: #22C55E;
+      --orb-3: #14B8A6;
+    }
+    [data-bg="violet"] {
+      --bg-canvas: #F1EEFC;
+      --bg-canvas-grad: linear-gradient(150deg, #E9E2FF 0%, #F5F3FF 48%, #FCE7F3 100%);
+      --orb-1: #8B5CF6;
+      --orb-2: #EC4899;
+      --orb-3: #4F46E5;
+    }
+    .dark[data-bg="violet"] {
+      --bg-canvas: #090612;
+      --bg-canvas-grad: radial-gradient(circle at 16% 14%, rgba(139, 92, 246, 0.28), transparent 46%), radial-gradient(circle at 84% 76%, rgba(236, 72, 153, 0.20), transparent 48%), #090612;
+      --orb-1: #8B5CF6;
+      --orb-2: #EC4899;
+      --orb-3: #6366F1;
+    }
+
+    .bg-style-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 7px;
+    }
+    .bg-style-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 4px;
+      border-radius: 14px;
+      background: var(--bg-fill-tertiary);
+      border: 1.5px solid transparent;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      transition: border-color 0.16s ease, transform 0.16s var(--ease-spring), color 0.16s ease;
+    }
+    .bg-style-btn.active {
+      border-color: var(--accent);
+      color: var(--text-primary);
+      background: var(--accent-soft);
+    }
+    .bg-style-preview {
+      width: 100%;
+      height: 30px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65), 0 3px 8px -3px rgba(0, 0, 0, 0.2);
     }
 
     *, *::before, *::after {
@@ -130,6 +246,8 @@
       margin: 0;
       padding: 0;
       background-color: var(--bg-canvas);
+      background-image: var(--bg-canvas-grad);
+      background-attachment: fixed;
       color: var(--text-primary);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
@@ -184,28 +302,49 @@
       pointer-events: none;
       overflow: hidden;
     }
+    @keyframes orbFloat {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(14px, 18px, 0) scale(1.06); }
+    }
     .ambient-orb-1 {
       position: absolute;
       top: -90px;
-      right: -70px;
-      width: 280px;
-      height: 280px;
+      right: -60px;
+      width: 340px;
+      height: 340px;
       border-radius: 50%;
-      background: var(--accent);
-      opacity: 0.11;
-      filter: blur(65px);
+      background: var(--orb-1);
+      opacity: 0.24;
+      filter: blur(75px);
+      animation: orbFloat 14s ease-in-out infinite;
     }
     .ambient-orb-2 {
       position: absolute;
-      bottom: 80px;
+      bottom: 70px;
       left: -80px;
-      width: 260px;
-      height: 260px;
+      width: 320px;
+      height: 320px;
       border-radius: 50%;
-      background: #34C759;
-      opacity: 0.08;
-      filter: blur(70px);
+      background: var(--orb-2);
+      opacity: 0.18;
+      filter: blur(80px);
+      animation: orbFloat 18s ease-in-out infinite reverse;
     }
+    .ambient-orb-3 {
+      position: absolute;
+      top: 38%;
+      left: 52%;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: var(--orb-3);
+      opacity: 0.16;
+      filter: blur(85px);
+      animation: orbFloat 20s ease-in-out infinite;
+    }
+    .dark .ambient-orb-1 { opacity: 0.28; }
+    .dark .ambient-orb-2 { opacity: 0.22; }
+    .dark .ambient-orb-3 { opacity: 0.22; }
 
     .app-header {
       position: sticky;
@@ -384,20 +523,25 @@
     }
 
     .surface-card {
-      background: var(--bg-surface);
+      background-color: var(--glass-surface-bg);
+      background-image: var(--glass-sheen);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
       border-radius: var(--card-radius);
       padding: var(--card-padding);
-      border: 0.5px solid var(--separator);
+      border: 1px solid var(--glass-border-subtle);
+      box-shadow: var(--glass-specular), var(--glass-shadow);
       margin-bottom: 14px;
     }
 
     .liquid-card {
-      background: var(--glass-card-bg);
+      background-color: var(--glass-card-bg);
+      background-image: var(--glass-sheen);
       backdrop-filter: var(--glass-blur);
       -webkit-backdrop-filter: var(--glass-blur);
       border-radius: var(--radius-xl);
       padding: 18px;
-      border: 0.5px solid var(--glass-border);
+      border: 1px solid var(--glass-border);
       box-shadow: var(--glass-specular), var(--glass-shadow);
       margin-bottom: 14px;
     }
@@ -464,8 +608,12 @@
       background: var(--bg-fill-tertiary);
       border-radius: 14px;
       padding: 10px 9px;
-      border: 0.5px solid var(--separator);
+      border: 1px solid var(--glass-border-subtle);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.45);
       min-width: 0;
+    }
+    .dark .mini-stat-box {
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
     }
 
     .mini-stat-label {
@@ -536,8 +684,12 @@
     }
 
     .quick-chip-btn {
-      background: var(--bg-surface);
-      border: 0.5px solid var(--separator);
+      background-color: var(--glass-surface-bg);
+      background-image: var(--glass-sheen);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--glass-border-subtle);
+      box-shadow: var(--glass-specular), 0 6px 18px -10px rgba(15, 23, 42, 0.14);
       border-radius: 16px;
       padding: 11px 12px;
       display: flex;
@@ -595,8 +747,12 @@
     }
 
     .account-wallet-card {
-      background: var(--bg-surface);
-      border: 0.5px solid var(--separator);
+      background-color: var(--glass-surface-bg);
+      background-image: var(--glass-sheen);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--glass-border-subtle);
+      box-shadow: var(--glass-specular), 0 8px 22px -12px rgba(15, 23, 42, 0.16);
       border-radius: 18px;
       padding: 13px;
       position: relative;
@@ -637,9 +793,13 @@
     }
 
     .grouped-list {
-      background: var(--bg-surface);
+      background-color: var(--glass-surface-bg);
+      background-image: var(--glass-sheen);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
       border-radius: var(--card-radius);
-      border: 0.5px solid var(--separator);
+      border: 1px solid var(--glass-border-subtle);
+      box-shadow: var(--glass-specular), var(--glass-shadow);
       overflow: hidden;
       margin-bottom: 14px;
     }
@@ -785,11 +945,12 @@
       pointer-events: auto;
       width: 100%;
       max-width: 540px;
-      background: var(--glass-bg);
+      background-color: var(--glass-bg);
+      background-image: var(--glass-sheen);
       backdrop-filter: var(--glass-blur);
       -webkit-backdrop-filter: var(--glass-blur);
-      border: 0.5px solid var(--glass-border);
-      box-shadow: var(--glass-specular), 0 12px 32px -8px rgba(0, 0, 0, 0.16);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-specular), 0 14px 36px -8px rgba(15, 23, 42, 0.22);
       border-radius: var(--radius-xl);
       padding: 5px;
       display: grid;
@@ -808,12 +969,13 @@
       color: var(--text-tertiary);
       font-size: 10.5px;
       font-weight: 600;
-      transition: background-color 0.18s ease, color 0.18s ease;
+      transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s var(--ease-spring);
     }
 
     .nav-tab-btn.active {
       background: var(--accent-soft);
       color: var(--accent-text);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.4);
     }
 
     .filter-scroll {
@@ -832,18 +994,25 @@
       padding: 8px 13px;
       min-height: 36px;
       border-radius: var(--radius-full);
-      background: var(--bg-surface);
-      border: 0.5px solid var(--separator);
+      background-color: var(--glass-surface-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--glass-border-subtle);
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.45);
       font-size: 12.5px;
       font-weight: 600;
       color: var(--text-secondary);
       white-space: nowrap;
       flex-shrink: 0;
     }
+    .dark .filter-pill {
+      box-shadow: inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+    }
     .filter-pill.active {
       background: var(--accent);
       color: var(--accent-contrast);
       border-color: var(--accent);
+      box-shadow: 0 4px 12px -4px var(--accent-glow);
     }
 
     .input-field {
@@ -851,8 +1020,10 @@
       min-height: 44px;
       padding: 10px 13px;
       border-radius: 13px;
-      border: 0.5px solid var(--separator);
+      border: 1px solid var(--separator);
       background: var(--bg-fill-tertiary);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       font-size: 15px;
       color: var(--text-primary);
     }
@@ -888,9 +1059,12 @@
     }
 
     .seg-btn.active {
-      background: var(--bg-surface);
+      background: var(--glass-surface-strong);
       color: var(--text-primary);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), 0 2px 8px rgba(0, 0, 0, 0.10);
+    }
+    .dark .seg-btn.active {
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 2px 8px rgba(0, 0, 0, 0.30);
     }
 
     .sheet-backdrop {
@@ -920,12 +1094,15 @@
       max-width: 600px;
       max-height: 90dvh;
       overflow-y: auto;
-      background: var(--bg-surface);
-      border-top-left-radius: 26px;
-      border-top-right-radius: 26px;
+      background-color: var(--glass-surface-strong);
+      background-image: var(--glass-sheen);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border-top-left-radius: 28px;
+      border-top-right-radius: 28px;
       padding: 10px 18px calc(24px + env(safe-area-inset-bottom, 0px));
-      border-top: 0.5px solid var(--glass-border);
-      box-shadow: 0 -12px 40px rgba(0, 0, 0, 0.18);
+      border-top: 1px solid var(--glass-border);
+      box-shadow: var(--glass-specular), 0 -14px 42px rgba(0, 0, 0, 0.24);
       animation: sheetSlideUp 0.26s var(--ease-spring);
     }
 
@@ -1000,22 +1177,26 @@
     .toast-banner {
       position: fixed;
       left: 50%;
-      bottom: calc(84px + env(safe-area-inset-bottom, 0px));
-      transform: translateX(-50%) translateY(20px);
+      top: calc(66px + env(safe-area-inset-top, 0px));
+      bottom: auto;
+      transform: translateX(-50%) translateY(-16px);
       z-index: 60;
-      background: rgba(28, 28, 30, 0.94);
+      width: max-content;
+      max-width: calc(100vw - 28px);
+      background: rgba(20, 22, 30, 0.92);
       color: #FFFFFF;
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      padding: 10px 14px;
-      border-radius: var(--radius-full);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      padding: 9px 14px;
+      border-radius: 18px;
       display: none;
       align-items: center;
+      justify-content: space-between;
       gap: 12px;
       font-size: 13px;
       font-weight: 500;
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
-      max-width: calc(100vw - 28px);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
     }
 
     .toast-banner.visible {
@@ -1085,17 +1266,25 @@
     }
 
     .empty-guide-card {
-      background: var(--bg-surface);
+      background-color: var(--glass-surface-bg);
+      background-image: var(--glass-sheen);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
       border: 1px dashed var(--separator);
+      box-shadow: var(--glass-specular), var(--glass-shadow);
       border-radius: var(--card-radius);
-      padding: 18px 16px;
+      padding: 20px 16px;
       text-align: center;
       margin-bottom: 14px;
     }
 
     .setup-banner {
-      background: var(--accent-soft);
-      border: 0.5px solid var(--separator);
+      background-color: var(--accent-soft);
+      background-image: var(--glass-sheen);
+      backdrop-filter: var(--glass-blur);
+      -webkit-backdrop-filter: var(--glass-blur);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-specular), var(--glass-shadow);
       border-radius: var(--card-radius);
       padding: 14px 16px;
       margin-bottom: 14px;
@@ -1104,12 +1293,163 @@
       justify-content: space-between;
       gap: 12px;
     }
+
+    /* ==========================================================================
+       ILUSTRACIONES 3D FINTECH & NUEVOS COMPONENTES FINANCIEROS
+       ========================================================================== */
+    .card-visual-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .illus-frame {
+      border-radius: 18px;
+      overflow: hidden;
+      flex-shrink: 0;
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(241, 245, 249, 0.90));
+      border: 1px solid rgba(255, 255, 255, 0.88);
+      box-shadow: 0 10px 24px -10px rgba(15, 23, 42, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    .dark .illus-frame {
+      border-color: rgba(255, 255, 255, 0.22);
+      box-shadow: 0 10px 26px -8px rgba(0, 0, 0, 0.55);
+      background: linear-gradient(145deg, rgba(232, 238, 248, 0.92), rgba(215, 224, 238, 0.88));
+    }
+    .dark .illus-frame img {
+      filter: brightness(0.94) contrast(1.04);
+    }
+    .illus-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .illus-hero { width: 76px; height: 76px; border-radius: 20px; }
+    .illus-md { width: 58px; height: 58px; border-radius: 16px; }
+    .illus-sm { width: 46px; height: 46px; border-radius: 13px; }
+    .illus-empty { width: 92px; height: 92px; border-radius: 22px; margin: 0 auto 12px; }
+
+    .safe-daily-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border-radius: var(--radius-full);
+      background: var(--accent-soft);
+      color: var(--accent-text);
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .health-ring-wrap {
+      position: relative;
+      width: 68px;
+      height: 68px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .health-ring-svg {
+      width: 68px;
+      height: 68px;
+      transform: rotate(-90deg);
+    }
+    .health-ring-score {
+      position: absolute;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .donut-wrap {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .donut-svg-box {
+      position: relative;
+      width: 132px;
+      height: 132px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto;
+    }
+    .donut-center-text {
+      position: absolute;
+      text-align: center;
+      max-width: 82px;
+    }
+    .donut-legend {
+      flex: 1 1 180px;
+      min-width: 0;
+      display: grid;
+      gap: 8px;
+    }
+    .donut-legend-row {
+      display: grid;
+      gap: 3px;
+    }
+    .donut-legend-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+    }
+    .donut-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .cmp-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 9px;
+      margin: 10px 0 6px;
+    }
+    .rule-bar-grid {
+      display: grid;
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .rule-bar-row {
+      display: grid;
+      gap: 4px;
+    }
+    .date-group-header {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 14px 4px 6px;
+    }
+    .debt-badge-owe { background: var(--danger-soft); color: var(--danger); }
+    .debt-badge-owed { background: var(--positive-soft); color: var(--positive); }
+    .section-visual-banner {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
   </style>
 </head>
 <body>
   <div class="ambient-orb-layer" aria-hidden="true">
     <div class="ambient-orb-1"></div>
     <div class="ambient-orb-2"></div>
+    <div class="ambient-orb-3"></div>
   </div>
 
   <header class="app-header">
@@ -1462,6 +1802,111 @@
     </div>
   </div>
 
+  <!-- 6B. Modal Deuda o Préstamo -->
+  <div class="sheet-backdrop" id="debtModalBackdrop" data-action="close-backdrop">
+    <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="debtModalTitle">
+      <div class="sheet-grabber"></div>
+      <div class="sheet-head">
+        <h2 class="sheet-title" id="debtModalTitle">Deuda o Préstamo</h2>
+        <button type="button" class="icon-circle-btn" data-action="close-modals" aria-label="Cerrar">✕</button>
+      </div>
+      <form id="debtForm">
+        <input type="hidden" id="debtIdInput" />
+        <div class="form-group">
+          <label class="form-label" for="debtKindSelect">Tipo</label>
+          <select class="input-field" id="debtKindSelect">
+            <option value="owe">Debo dinero (Pasivo / Crédito)</option>
+            <option value="owed">Me deben dinero (Por cobrar)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="debtTitleInput">Concepto</label>
+          <input type="text" maxlength="50" class="input-field" id="debtTitleInput" placeholder="Ej. Tarjeta Nu, Préstamo moto, Préstamo a Juan" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="debtCreditorInput">Persona o Entidad</label>
+          <input type="text" maxlength="40" class="input-field" id="debtCreditorInput" placeholder="Ej. Banco, Familiar, Cooperativa" />
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <div class="form-group">
+            <label class="form-label" for="debtTotalInput">Monto total (COP)</label>
+            <input type="number" inputmode="numeric" min="100" step="any" class="input-field tabular" id="debtTotalInput" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="debtPaidInput">Ya pagado (COP)</label>
+            <input type="number" inputmode="numeric" min="0" step="any" class="input-field tabular" id="debtPaidInput" value="0" />
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+          <div class="form-group">
+            <label class="form-label" for="debtDueDayInput">Día cuota mensual (opcional)</label>
+            <input type="number" inputmode="numeric" min="0" max="31" class="input-field tabular" id="debtDueDayInput" placeholder="0 = sin día fijo" value="0" />
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="debtColorInput">Color</label>
+            <input type="color" class="input-field" id="debtColorInput" value="#EF4444" style="height:44px;padding:4px;" />
+          </div>
+        </div>
+        <button type="submit" class="btn-block-primary tap-spring">Guardar registro</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 6C. Modal Abonar a Deuda / Cobrar Préstamo -->
+  <div class="sheet-backdrop" id="debtPayBackdrop" data-action="close-backdrop">
+    <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="debtPayTitle">
+      <div class="sheet-grabber"></div>
+      <div class="sheet-head">
+        <h2 class="sheet-title" id="debtPayTitle">Registrar Abono</h2>
+        <button type="button" class="icon-circle-btn" data-action="close-modals" aria-label="Cerrar">✕</button>
+      </div>
+      <form id="debtPayForm">
+        <input type="hidden" id="debtPayIdInput" />
+        <p id="debtPayMeta" style="margin:0 0 12px;font-size:13px;color:var(--text-secondary);"></p>
+        <div class="form-group">
+          <label class="form-label" for="debtPayAmountInput">Monto del abono (COP)</label>
+          <input type="number" inputmode="numeric" min="100" step="any" class="input-field tabular" id="debtPayAmountInput" required />
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="debtPayAccountSelect" id="debtPayAccountLabel">Cuenta asociada</label>
+          <select class="input-field" id="debtPayAccountSelect"></select>
+        </div>
+        <button type="submit" class="btn-block-primary tap-spring">Confirmar abono</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 6D. Modal Aportar o Retirar de Proyecto / Hucha -->
+  <div class="sheet-backdrop" id="projectFundBackdrop" data-action="close-backdrop">
+    <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="projectFundTitle">
+      <div class="sheet-grabber"></div>
+      <div class="sheet-head">
+        <h2 class="sheet-title" id="projectFundTitle">Mover fondos de proyecto</h2>
+        <button type="button" class="icon-circle-btn" data-action="close-modals" aria-label="Cerrar">✕</button>
+      </div>
+      <form id="projectFundForm">
+        <input type="hidden" id="pfProjIdInput" />
+        <p id="pfProjMeta" style="margin:0 0 12px;font-size:13px;color:var(--text-secondary);"></p>
+        <div class="segmented-row" style="grid-template-columns:1fr 1fr;" role="group" aria-label="Acción">
+          <button type="button" class="seg-btn active" data-action="set-pf-mode" data-mode="add">Aportar</button>
+          <button type="button" class="seg-btn" data-action="set-pf-mode" data-mode="withdraw">Retirar</button>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="pfAmountInput">Monto (COP)</label>
+          <input type="number" inputmode="numeric" min="100" step="any" class="input-field tabular" id="pfAmountInput" placeholder="Ej. 35000" required />
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
+            <button type="button" class="filter-pill tap-spring" data-action="set-pf-chip" data-val="10000">$10k</button>
+            <button type="button" class="filter-pill tap-spring" data-action="set-pf-chip" data-val="20000">$20k</button>
+            <button type="button" class="filter-pill tap-spring" data-action="set-pf-chip" data-val="50000">$50k</button>
+            <button type="button" class="filter-pill tap-spring" data-action="set-pf-chip" data-val="100000">$100k</button>
+            <button type="button" class="filter-pill tap-spring" id="pfCompleteMetaBtn" data-action="set-pf-chip" data-val="0">Completar meta</button>
+          </div>
+        </div>
+        <button type="submit" class="btn-block-primary tap-spring">Aplicar al proyecto</button>
+      </form>
+    </div>
+  </div>
+
   <!-- 7. Centro de Notificaciones y Alertas -->
   <div class="sheet-backdrop" id="notifCenterBackdrop" data-action="close-backdrop">
     <div class="bottom-sheet" role="dialog" aria-modal="true" aria-labelledby="notifCenterTitle">
@@ -1496,7 +1941,45 @@
 
       const STORAGE_KEY = 'mi_dinero_clean_v3';
       const BACKUP_KEY = 'mi_dinero_clean_backup_prev';
+      const MAX_JSON_BYTES = 5 * 1024 * 1024;
+      const ALLOWED_NATURES = ['hormiga', 'necesario', 'ocio', 'ingreso', 'transferencia'];
+      const ALLOWED_TX_TYPES = ['expense', 'income', 'transfer'];
       const memoryStorage = {};
+
+      function csvCell(val) {
+        let s = String(val === null || val === undefined ? '' : val);
+        if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+        return '"' + s.replace(/"/g, '""') + '"';
+      }
+
+      function renderIllus(file, sizeClass, altText) {
+        return `<div class="illus-frame ${sizeClass || 'illus-md'}"><img src="./img/${esc(file)}" alt="${esc(altText || '')}" decoding="async" onerror="this.closest('.illus-frame').style.display='none'" /></div>`;
+      }
+
+      function getMonthKey(dateObj) {
+        const d = dateObj || new Date();
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+      }
+
+      function getPrevMonthKey() {
+        const d = new Date();
+        d.setDate(1);
+        d.setMonth(d.getMonth() - 1);
+        return getMonthKey(d);
+      }
+
+      function formatGroupDateLabel(iso) {
+        const today = todayISO();
+        const yesterday = offsetDateISO(1);
+        if (iso === today) return 'Hoy';
+        if (iso === yesterday) return 'Ayer';
+        const parts = String(iso || '').split('-');
+        if (parts.length !== 3) return iso;
+        const d = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+        if (Number.isNaN(d.getTime())) return iso;
+        const txt = d.toLocaleDateString('es-CO', { weekday: 'short', day: 'numeric', month: 'short' });
+        return txt.charAt(0).toUpperCase() + txt.slice(1);
+      }
 
       function safeGetStorage(key) {
         try {
@@ -1653,6 +2136,7 @@
             theme: 'light',
             accentColor: '#007AFF',
             glassIntensity: 'balanced',
+            bgStyle: 'aurora',
             privacyMode: false,
             dailyGoal: 0,
             cycleStartDay: 1,
@@ -1664,6 +2148,7 @@
           transactions: [],
           projects: [],
           reminders: [],
+          debts: [],
           quickButtons: [],
           alertFeed: []
         };
@@ -1673,7 +2158,10 @@
         state: null,
         activeTab: 'overview',
         movFilter: 'all',
+        movPeriod: 'month',
         movSearch: '',
+        analyticsPeriod: 'month',
+        projectFundMode: 'add',
         txModalType: 'expense',
         undoSnapshot: null,
         pendingConfirmFn: null,
@@ -1714,26 +2202,170 @@
 
         normalizeState(parsed) {
           const clean = createCleanState();
+          const rawSet = (parsed && parsed.settings && typeof parsed.settings === 'object') ? parsed.settings : {};
+          const rawNotif = (rawSet.notifications && typeof rawSet.notifications === 'object') ? rawSet.notifications : {};
+          const defNotif = createDefaultNotificationPrefs();
+
+          const sentLog = {};
+          if (rawNotif.sentLog && typeof rawNotif.sentLog === 'object' && !Array.isArray(rawNotif.sentLog)) {
+            Object.keys(rawNotif.sentLog).slice(0, 200).forEach((k) => {
+              const v = Number(rawNotif.sentLog[k]);
+              if (Number.isFinite(v)) sentLog[String(k).slice(0, 80)] = v;
+            });
+          }
+
           const settings = {
-            ...clean.settings,
-            ...(parsed && parsed.settings ? parsed.settings : {}),
+            userName: String(rawSet.userName || '').trim().slice(0, 30),
+            appName: String(rawSet.appName || clean.settings.appName).trim().slice(0, 32) || clean.settings.appName,
+            theme: rawSet.theme === 'dark' ? 'dark' : 'light',
+            accentColor: escColor(rawSet.accentColor || clean.settings.accentColor),
+            glassIntensity: ['subtle', 'balanced', 'intense'].includes(rawSet.glassIntensity) ? rawSet.glassIntensity : 'balanced',
+            bgStyle: ['aurora', 'ocean', 'sunset', 'emerald', 'violet'].includes(rawSet.bgStyle) ? rawSet.bgStyle : 'aurora',
+            privacyMode: Boolean(rawSet.privacyMode),
+            dailyGoal: Math.max(0, Math.min(1000000000, Math.round(Number(rawSet.dailyGoal) || 0))),
+            cycleStartDay: Math.min(28, Math.max(1, Math.round(Number(rawSet.cycleStartDay) || 1))),
+            lastCycleKey: String(rawSet.lastCycleKey || clean.settings.lastCycleKey).slice(0, 24),
             notifications: {
-              ...createDefaultNotificationPrefs(),
-              ...(parsed && parsed.settings && parsed.settings.notifications ? parsed.settings.notifications : {})
+              enabled: Boolean(rawNotif.enabled),
+              fixedDue: rawNotif.fixedDue !== undefined ? Boolean(rawNotif.fixedDue) : defNotif.fixedDue,
+              budgetAlert: rawNotif.budgetAlert !== undefined ? Boolean(rawNotif.budgetAlert) : defNotif.budgetAlert,
+              hormigaAlert: rawNotif.hormigaAlert !== undefined ? Boolean(rawNotif.hormigaAlert) : defNotif.hormigaAlert,
+              lowBalanceAlert: rawNotif.lowBalanceAlert !== undefined ? Boolean(rawNotif.lowBalanceAlert) : defNotif.lowBalanceAlert,
+              lowBalanceThreshold: Math.max(0, Math.min(1000000000, Math.round(Number(rawNotif.lowBalanceThreshold ?? defNotif.lowBalanceThreshold) || 0))),
+              dailyGoalAlert: rawNotif.dailyGoalAlert !== undefined ? Boolean(rawNotif.dailyGoalAlert) : defNotif.dailyGoalAlert,
+              dailyCheckin: rawNotif.dailyCheckin !== undefined ? Boolean(rawNotif.dailyCheckin) : defNotif.dailyCheckin,
+              dailyCheckinHour: /^\d{2}:\d{2}$/.test(String(rawNotif.dailyCheckinHour || '')) ? String(rawNotif.dailyCheckinHour) : defNotif.dailyCheckinHour,
+              sentLog
             }
           };
-          if (!settings.notifications.sentLog || typeof settings.notifications.sentLog !== 'object') {
-            settings.notifications.sentLog = {};
-          }
+
+          const accounts = Array.isArray(parsed && parsed.accounts)
+            ? parsed.accounts
+                .filter((a) => a && typeof a === 'object' && a.name)
+                .map((a) => ({
+                  id: String(a.id || uid('acc')).slice(0, 64),
+                  name: String(a.name).trim().slice(0, 32),
+                  balance: Math.max(-1000000000, Math.min(1000000000, Math.round(Number(a.balance) || 0))),
+                  color: escColor(a.color)
+                }))
+            : [];
+
+          const rawCats = Array.isArray(parsed && parsed.categories) && parsed.categories.length > 0
+            ? parsed.categories
+                .filter((c) => c && typeof c === 'object' && c.name)
+                .map((c) => ({
+                  id: String(c.id || uid('cat')).slice(0, 64),
+                  name: String(c.name).trim().slice(0, 36),
+                  tag: String(c.tag || c.name.slice(0, 2)).trim().slice(0, 2).toUpperCase() || 'CT',
+                  color: escColor(c.color),
+                  nature: ALLOWED_NATURES.includes(c.nature) ? c.nature : 'necesario',
+                  monthlyBudget: Math.max(0, Math.min(1000000000, Math.round(Number(c.monthlyBudget) || 0)))
+                }))
+            : clean.categories;
+
+          const transactions = Array.isArray(parsed && parsed.transactions)
+            ? parsed.transactions
+                .filter((t) => t && typeof t === 'object' && ALLOWED_TX_TYPES.includes(t.type))
+                .map((t) => ({
+                  id: String(t.id || uid('tx')).slice(0, 64),
+                  type: t.type,
+                  amount: Math.max(0, Math.min(1000000000, Math.round(Number(t.amount) || 0))),
+                  categoryId: String(t.categoryId || 'cat_hormiga').slice(0, 64),
+                  nature: ALLOWED_NATURES.includes(t.nature) ? t.nature : 'necesario',
+                  accountId: String(t.accountId || '').slice(0, 64),
+                  toAccountId: t.toAccountId ? String(t.toAccountId).slice(0, 64) : null,
+                  note: String(t.note || '').trim().slice(0, 80),
+                  date: /^\d{4}-\d{2}-\d{2}$/.test(String(t.date || '')) ? String(t.date) : todayISO(),
+                  isOpening: Boolean(t.isOpening)
+                }))
+            : [];
+
+          const projects = Array.isArray(parsed && parsed.projects)
+            ? parsed.projects
+                .filter((p) => p && typeof p === 'object' && p.name)
+                .map((p) => ({
+                  id: String(p.id || uid('proj')).slice(0, 64),
+                  name: String(p.name).trim().slice(0, 50),
+                  target: Math.max(1000, Math.min(1000000000, Math.round(Number(p.target) || 1000))),
+                  saved: Math.max(0, Math.min(1000000000, Math.round(Number(p.saved) || 0))),
+                  color: escColor(p.color)
+                }))
+            : [];
+
+          const reminders = Array.isArray(parsed && parsed.reminders)
+            ? parsed.reminders
+                .filter((r) => r && typeof r === 'object' && r.title)
+                .map((r) => ({
+                  id: String(r.id || uid('rem')).slice(0, 64),
+                  title: String(r.title).trim().slice(0, 50),
+                  amount: Math.max(100, Math.min(1000000000, Math.round(Number(r.amount) || 100))),
+                  dueDay: Math.min(31, Math.max(1, Math.round(Number(r.dueDay) || 1))),
+                  notifyDaysBefore: Math.min(15, Math.max(0, Math.round(Number(r.notifyDaysBefore !== undefined ? r.notifyDaysBefore : 3) || 0))),
+                  accountId: String(r.accountId || '').slice(0, 64),
+                  categoryId: String(r.categoryId || 'cat_fijos').slice(0, 64),
+                  paidThisCycle: Boolean(r.paidThisCycle),
+                  lastTxId: r.lastTxId ? String(r.lastTxId).slice(0, 64) : null
+                }))
+            : [];
+
+          const debts = Array.isArray(parsed && parsed.debts)
+            ? parsed.debts
+                .filter((d) => d && typeof d === 'object' && d.title)
+                .map((d) => {
+                  const total = Math.max(100, Math.min(1000000000, Math.round(Number(d.totalAmount) || 100)));
+                  const paid = Math.max(0, Math.min(total, Math.round(Number(d.paidAmount) || 0)));
+                  return {
+                    id: String(d.id || uid('debt')).slice(0, 64),
+                    kind: d.kind === 'owed' ? 'owed' : 'owe',
+                    title: String(d.title).trim().slice(0, 50),
+                    creditor: String(d.creditor || '').trim().slice(0, 40),
+                    totalAmount: total,
+                    paidAmount: paid,
+                    dueDay: Math.min(31, Math.max(0, Math.round(Number(d.dueDay) || 0))),
+                    color: escColor(d.color || (d.kind === 'owed' ? '#10B981' : '#EF4444'))
+                  };
+                })
+            : [];
+
+          const quickButtons = Array.isArray(parsed && parsed.quickButtons)
+            ? parsed.quickButtons
+                .filter((q) => q && typeof q === 'object' && q.label)
+                .map((q) => ({
+                  id: String(q.id || uid('qb')).slice(0, 64),
+                  label: String(q.label).trim().slice(0, 28),
+                  type: q.type === 'income' ? 'income' : 'expense',
+                  amount: Math.max(100, Math.min(1000000000, Math.round(Number(q.amount) || 100))),
+                  categoryId: String(q.categoryId || 'cat_hormiga').slice(0, 64),
+                  accountId: String(q.accountId || '').slice(0, 64)
+                }))
+            : [];
+
+          const alertFeed = Array.isArray(parsed && parsed.alertFeed)
+            ? parsed.alertFeed
+                .slice(0, 30)
+                .filter((al) => al && typeof al === 'object' && al.title)
+                .map((al) => ({
+                  id: String(al.id || uid('al')).slice(0, 64),
+                  title: String(al.title).slice(0, 90),
+                  body: String(al.body || '').slice(0, 220),
+                  level: ['info', 'warning', 'danger', 'positive'].includes(al.level) ? al.level : 'info',
+                  tab: ['overview', 'movements', 'projects', 'analytics', 'settings'].includes(al.tab) ? al.tab : 'overview',
+                  date: String(al.date || todayISO()).slice(0, 16),
+                  time: String(al.time || '').slice(0, 16),
+                  read: Boolean(al.read)
+                }))
+            : [];
+
           return {
             settings,
-            accounts: Array.isArray(parsed && parsed.accounts) ? parsed.accounts : [],
-            categories: Array.isArray(parsed && parsed.categories) && parsed.categories.length > 0 ? parsed.categories : clean.categories,
-            transactions: Array.isArray(parsed && parsed.transactions) ? parsed.transactions : [],
-            projects: Array.isArray(parsed && parsed.projects) ? parsed.projects : [],
-            reminders: Array.isArray(parsed && parsed.reminders) ? parsed.reminders : [],
-            quickButtons: Array.isArray(parsed && parsed.quickButtons) ? parsed.quickButtons : [],
-            alertFeed: Array.isArray(parsed && parsed.alertFeed) ? parsed.alertFeed : []
+            accounts,
+            categories: rawCats.length > 0 ? rawCats : clean.categories,
+            transactions,
+            projects,
+            reminders,
+            debts,
+            quickButtons,
+            alertFeed
           };
         },
 
@@ -1825,6 +2457,41 @@
           });
         },
 
+        getDaysUntilDue(dueDay) {
+          const now = new Date();
+          const todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+          const cut = Math.min(28, Math.max(1, Number(this.state.settings.cycleStartDay) || 1));
+          const cycle = computeCycleInfo(now, cut);
+          let targetYear = cycle.cycleYear;
+          let targetMonth = cycle.cycleMonth;
+          if (dueDay < cut) {
+            targetMonth += 1;
+            if (targetMonth > 11) {
+              targetMonth = 0;
+              targetYear += 1;
+            }
+          }
+          const maxDayInMonth = new Date(targetYear, targetMonth + 1, 0).getDate();
+          const clampedDay = Math.min(maxDayInMonth, Math.max(1, Number(dueDay) || 1));
+          const targetMid = new Date(targetYear, targetMonth, clampedDay);
+          return Math.round((targetMid.getTime() - todayMid.getTime()) / 86400000);
+        },
+
+        getCycleDaysRemaining() {
+          const now = new Date();
+          const todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+          const cut = Math.min(28, Math.max(1, Number(this.state.settings.cycleStartDay) || 1));
+          const cycle = computeCycleInfo(now, cut);
+          let nextYear = cycle.cycleYear;
+          let nextMonth = cycle.cycleMonth + 1;
+          if (nextMonth > 11) {
+            nextMonth = 0;
+            nextYear += 1;
+          }
+          const nextCutMid = new Date(nextYear, nextMonth, cut);
+          return Math.max(1, Math.round((nextCutMid.getTime() - todayMid.getTime()) / 86400000));
+        },
+
         getMetrics() {
           this.recalculateAllAccountBalances();
           const totalAccounts = this.state.accounts.reduce((s, a) => s + (Number(a.balance) || 0), 0);
@@ -1833,6 +2500,17 @@
             .filter((r) => !r.paidThisCycle)
             .reduce((s, r) => s + (Number(r.amount) || 0), 0);
           const freeBalance = totalAccounts - totalProjects - pendingFixed;
+
+          const totalDebtOwe = (this.state.debts || [])
+            .filter((d) => d.kind === 'owe')
+            .reduce((s, d) => s + Math.max(0, (Number(d.totalAmount) || 0) - (Number(d.paidAmount) || 0)), 0);
+          const totalDebtOwed = (this.state.debts || [])
+            .filter((d) => d.kind === 'owed')
+            .reduce((s, d) => s + Math.max(0, (Number(d.totalAmount) || 0) - (Number(d.paidAmount) || 0)), 0);
+          const netWorth = totalAccounts - totalDebtOwe + totalDebtOwed;
+
+          const cycleDaysLeft = this.getCycleDaysRemaining();
+          const safeDailySpend = freeBalance > 0 ? Math.floor(freeBalance / cycleDaysLeft) : 0;
 
           const today = todayISO();
           let todayIncome = 0;
@@ -1864,6 +2542,11 @@
             pendingFixed,
             freeBalance,
             freePct,
+            totalDebtOwe,
+            totalDebtOwed,
+            netWorth,
+            cycleDaysLeft,
+            safeDailySpend,
             todayIncome,
             todayExpense,
             todayNet: todayIncome - todayExpense,
@@ -1872,6 +2555,98 @@
             dailyGoal,
             goalPct
           };
+        },
+
+        getHealthScore() {
+          const m = this.getMetrics();
+          const ym = getMonthKey();
+          let monthIncome = 0;
+          let monthExpense = 0;
+          let hormigaTotal = 0;
+          this.state.transactions.forEach((tx) => {
+            if (tx.isOpening || !String(tx.date).startsWith(ym)) return;
+            const amt = Number(tx.amount) || 0;
+            if (tx.type === 'income') monthIncome += amt;
+            if (tx.type === 'expense') {
+              monthExpense += amt;
+              if (tx.nature === 'hormiga') hormigaTotal += amt;
+            }
+          });
+
+          const hasData = this.state.accounts.length > 0 || monthIncome > 0 || monthExpense > 0;
+          if (!hasData) {
+            return {
+              hasData: false,
+              score: 0,
+              label: 'Listo para medir',
+              badgeClass: 'badge-accent',
+              color: 'var(--accent)',
+              savingsRate: 0,
+              hormigaPct: 0,
+              tips: ['Crea tu primera cuenta y registra movimientos para calcular tu puntaje en vivo.']
+            };
+          }
+
+          let score = 0;
+          const tips = [];
+
+          // 1. Liquidez libre (25 pts)
+          if (m.freeBalance > 0) {
+            score += m.freePct >= 30 ? 25 : (m.freePct >= 15 ? 18 : 11);
+            if (m.freePct < 15) tips.push('Tu margen libre es ajustado (<15%). Cuida gastos no esenciales hasta el corte.');
+          } else {
+            tips.push('Tu saldo disponible libre está en cero o negativo tras apartados y pagos fijos.');
+          }
+
+          // 2. Tasa de ahorro mensual (25 pts)
+          const savingsRate = monthIncome > 0 ? Math.round(((monthIncome - monthExpense) / monthIncome) * 100) : (monthExpense > 0 ? -100 : 0);
+          if (monthIncome > 0) {
+            if (savingsRate >= 20) score += 25;
+            else if (savingsRate >= 10) score += 18;
+            else if (savingsRate >= 0) score += 10;
+            else tips.push('Este mes gastaste más de lo que ingresó. Revisa tus categorías principales.');
+          } else if (monthExpense === 0) {
+            score += 15;
+          }
+
+          // 3. Control de gastos hormiga (20 pts)
+          const hormigaPct = monthExpense > 0 ? Math.round((hormigaTotal / monthExpense) * 100) : 0;
+          if (hormigaPct <= 10) score += 20;
+          else if (hormigaPct <= 20) score += 14;
+          else if (hormigaPct <= 30) score += 8;
+          else tips.push(`Los gastos hormiga representan ${hormigaPct}% del gasto mensual.`);
+
+          // 4. Pagos fijos y presupuestos al día (15 pts)
+          const overdueRems = this.state.reminders.filter((r) => !r.paidThisCycle && this.getDaysUntilDue(r.dueDay) < 0).length;
+          const overBudgets = this.state.categories.filter((c) => {
+            if (!c.monthlyBudget || c.monthlyBudget <= 0) return false;
+            const spent = this.state.transactions
+              .filter((t) => !t.isOpening && t.type === 'expense' && t.categoryId === c.id && String(t.date).startsWith(ym))
+              .reduce((s, t) => s + (Number(t.amount) || 0), 0);
+            return spent > c.monthlyBudget;
+          }).length;
+          if (overdueRems === 0 && overBudgets === 0) score += 15;
+          else {
+            score += Math.max(0, 15 - overdueRems * 6 - overBudgets * 5);
+            if (overdueRems > 0) tips.push(`Tienes ${overdueRems} pago(s) fijo(s) vencido(s) por marcar.`);
+            if (overBudgets > 0) tips.push(`Superaste el tope mensual en ${overBudgets} categoría(s).`);
+          }
+
+          // 5. Respaldo en proyectos / deudas bajo control (15 pts)
+          if (m.totalProjects > 0 && m.totalDebtOwe <= m.totalAccounts) score += 15;
+          else if (m.totalProjects > 0 || m.totalDebtOwe === 0) score += 10;
+          else {
+            score += 4;
+            tips.push('Crea una hucha o fondo de emergencia para protegerte de imprevistos.');
+          }
+
+          score = Math.min(100, Math.max(0, Math.round(score)));
+          const label = score >= 80 ? 'Saludable' : (score >= 55 ? 'Estable' : 'Atención');
+          const badgeClass = score >= 80 ? 'badge-positive' : (score >= 55 ? 'badge-warning' : 'badge-danger');
+          const color = score >= 80 ? 'var(--positive)' : (score >= 55 ? 'var(--warning)' : 'var(--danger)');
+          if (tips.length === 0) tips.push('Excelente equilibrio entre liquidez, ahorro y control de gastos.');
+
+          return { hasData: true, score, label, badgeClass, color, savingsRate, hormigaPct, tips: tips.slice(0, 2) };
         },
 
         verifyAccountingIntegrity() {
@@ -1892,7 +2667,8 @@
             });
             if (Math.round(sum) !== Math.round(a.balance)) accountsOk = false;
           });
-          return { ok: formulaOk && accountsOk, formulaOk, accountsOk, metrics: m };
+          const debtsOk = (this.state.debts || []).every((d) => d.paidAmount >= 0 && d.paidAmount <= d.totalAmount);
+          return { ok: formulaOk && accountsOk && debtsOk, formulaOk, accountsOk, debtsOk, metrics: m };
         },
 
         /* ======================================================================
@@ -2013,13 +2789,12 @@
         evaluateScheduledNotifications() {
           const prefs = this.state.settings.notifications;
           const now = new Date();
-          const todayDay = now.getDate();
 
           // 1. Alertas de pagos fijos vencidos o próximos a vencer
           if (prefs.fixedDue) {
             this.state.reminders.forEach((rem) => {
               if (rem.paidThisCycle) return;
-              const diff = rem.dueDay - todayDay;
+              const diff = this.getDaysUntilDue(rem.dueDay);
               const lead = Number(rem.notifyDaysBefore !== undefined ? rem.notifyDaysBefore : 3);
               if (diff < 0) {
                 this.triggerSmartAlert(
@@ -2044,6 +2819,22 @@
                   'warning',
                   'overview',
                   `rem_soon_${rem.id}_${diff}`
+                );
+              }
+            });
+
+            // Alertas de cuotas próximas en deudas pendientes
+            (this.state.debts || []).forEach((d) => {
+              const remaining = (Number(d.totalAmount) || 0) - (Number(d.paidAmount) || 0);
+              if (remaining <= 0 || !d.dueDay || d.dueDay <= 0) return;
+              const diff = this.getDaysUntilDue(d.dueDay);
+              if (diff >= 0 && diff <= 2) {
+                this.triggerSmartAlert(
+                  diff === 0 ? `Cuota hoy: ${d.title}` : `Cuota en ${diff} d: ${d.title}`,
+                  `Saldo pendiente: ${formatMoney(remaining, false)}. Registra tu abono en Proyectos y Deudas.`,
+                  'warning',
+                  'projects',
+                  `debt_due_${d.id}_${diff}`
                 );
               }
             });
@@ -2217,6 +3008,13 @@
               </div>`;
 
           body.innerHTML = `
+            <div class="section-visual-banner surface-card" style="margin-bottom:12px;">
+              ${renderIllus('05_alerta_gasto_alto.jpg', 'illus-sm', 'Alertas financieras')}
+              <div style="min-width:0;">
+                <div style="font-size:13.5px;font-weight:700;">Radar Financiero Activo</div>
+                <div style="font-size:12px;color:var(--text-secondary);">Monitoreo automático de vencimientos, topes y gastos hormiga.</div>
+              </div>
+            </div>
             ${statusHtml}
             ${feedHtml}
             <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
@@ -2237,6 +3035,7 @@
           }
           root.style.colorScheme = isDark ? 'dark' : 'light';
           root.setAttribute('data-glass', s.glassIntensity || 'balanced');
+          root.setAttribute('data-bg', s.bgStyle || 'aurora');
           const accent = escColor(s.accentColor || '#007AFF');
           root.style.setProperty('--accent', accent);
           root.style.setProperty('--accent-soft', hexToRgba(accent, isDark ? 0.24 : 0.12));
@@ -2472,6 +3271,20 @@
               this.openProjectModal(target.getAttribute('data-id') || '');
               return;
             }
+            if (action === 'open-project-fund') {
+              this.openProjectFundModal(target.getAttribute('data-id') || '');
+              return;
+            }
+            if (action === 'set-pf-mode') {
+              this.setProjectFundMode(target.getAttribute('data-mode') || 'add');
+              return;
+            }
+            if (action === 'set-pf-chip') {
+              const val = Number(target.getAttribute('data-val')) || 0;
+              const inp = document.getElementById('pfAmountInput');
+              if (inp && val > 0) inp.value = val;
+              return;
+            }
             if (action === 'fund-project') {
               this.adjustProjectFunds(target.getAttribute('data-id'), Number(target.getAttribute('data-delta')) || 0);
               return;
@@ -2480,12 +3293,34 @@
               this.confirmDeleteProject(target.getAttribute('data-id'));
               return;
             }
+            if (action === 'open-debt-modal') {
+              this.openDebtModal(target.getAttribute('data-id') || '');
+              return;
+            }
+            if (action === 'open-debt-pay') {
+              this.openDebtPayModal(target.getAttribute('data-id') || '');
+              return;
+            }
+            if (action === 'delete-debt') {
+              this.confirmDeleteDebt(target.getAttribute('data-id') || '');
+              return;
+            }
             if (action === 'delete-tx') {
               this.deleteTransaction(target.getAttribute('data-id'));
               return;
             }
             if (action === 'set-mov-filter') {
               this.movFilter = target.getAttribute('data-filter') || 'all';
+              this.render();
+              return;
+            }
+            if (action === 'set-mov-period') {
+              this.movPeriod = target.getAttribute('data-period') || 'month';
+              this.render();
+              return;
+            }
+            if (action === 'set-analytics-period') {
+              this.analyticsPeriod = target.getAttribute('data-period') || 'month';
               this.render();
               return;
             }
@@ -2505,6 +3340,15 @@
             }
             if (action === 'set-glass') {
               this.state.settings.glassIntensity = target.getAttribute('data-glass') || 'balanced';
+              this.saveState();
+              this.applyThemeAndTokens();
+              this.render();
+              return;
+            }
+            if (action === 'set-bg') {
+              const allowed = ['aurora', 'ocean', 'sunset', 'emerald', 'violet'];
+              const nextBg = target.getAttribute('data-bg') || 'aurora';
+              this.state.settings.bgStyle = allowed.includes(nextBg) ? nextBg : 'aurora';
               this.saveState();
               this.applyThemeAndTokens();
               this.render();
@@ -2612,6 +3456,9 @@
           document.addEventListener('submit', (e) => {
             if (e.target.id === 'txForm') { e.preventDefault(); this.handleTxSubmit(); }
             if (e.target.id === 'projectForm') { e.preventDefault(); this.handleProjectSubmit(); }
+            if (e.target.id === 'projectFundForm') { e.preventDefault(); this.handleProjectFundSubmit(); }
+            if (e.target.id === 'debtForm') { e.preventDefault(); this.handleDebtSubmit(); }
+            if (e.target.id === 'debtPayForm') { e.preventDefault(); this.handleDebtPaySubmit(); }
             if (e.target.id === 'reminderForm') { e.preventDefault(); this.handleReminderSubmit(); }
             if (e.target.id === 'categoryForm') { e.preventDefault(); this.handleCategorySubmit(); }
             if (e.target.id === 'accountForm') { e.preventDefault(); this.handleAccountSubmit(); }
@@ -3066,6 +3913,183 @@
           );
         },
 
+        openProjectFundModal(projId) {
+          const p = this.state.projects.find((x) => x.id === projId);
+          if (!p) return;
+          const m = this.getMetrics();
+          const avail = Math.max(0, m.totalAccounts - m.totalProjects);
+          const remaining = Math.max(0, (Number(p.target) || 0) - (Number(p.saved) || 0));
+          document.getElementById('projectFundTitle').textContent = p.name;
+          document.getElementById('pfProjIdInput').value = p.id;
+          document.getElementById('pfProjMeta').textContent = `Apartado: ${formatMoney(p.saved, false)} de ${formatMoney(p.target, false)} • Disponible en cuentas: ${formatMoney(avail, false)}`;
+          document.getElementById('pfAmountInput').value = remaining > 0 ? Math.min(remaining, Math.max(10000, avail || remaining)) : 20000;
+          const completeBtn = document.getElementById('pfCompleteMetaBtn');
+          if (completeBtn) {
+            if (remaining > 0) {
+              completeBtn.style.display = 'inline-flex';
+              completeBtn.setAttribute('data-val', String(remaining));
+              completeBtn.textContent = `Faltan ${formatMoney(remaining, false)}`;
+            } else {
+              completeBtn.style.display = 'none';
+            }
+          }
+          this.setProjectFundMode('add');
+          document.getElementById('projectFundBackdrop').classList.add('open');
+        },
+
+        setProjectFundMode(mode) {
+          this.projectFundMode = mode === 'withdraw' ? 'withdraw' : 'add';
+          document.querySelectorAll('#projectFundForm .seg-btn').forEach((btn) => {
+            btn.classList.toggle('active', btn.getAttribute('data-mode') === this.projectFundMode);
+          });
+        },
+
+        handleProjectFundSubmit() {
+          const id = document.getElementById('pfProjIdInput').value;
+          const amt = Math.round(Number(document.getElementById('pfAmountInput').value) || 0);
+          if (!id || amt <= 0) {
+            this.showToast('Ingresa un monto válido mayor a 0', false);
+            return;
+          }
+          const delta = this.projectFundMode === 'withdraw' ? -amt : amt;
+          this.closeAllModals();
+          this.adjustProjectFunds(id, delta);
+        },
+
+        openDebtModal(debtId) {
+          if (debtId) {
+            const d = (this.state.debts || []).find((x) => x.id === debtId);
+            if (!d) return;
+            document.getElementById('debtModalTitle').textContent = 'Editar deuda / préstamo';
+            document.getElementById('debtIdInput').value = d.id;
+            document.getElementById('debtKindSelect').value = d.kind || 'owe';
+            document.getElementById('debtTitleInput').value = d.title;
+            document.getElementById('debtCreditorInput').value = d.creditor || '';
+            document.getElementById('debtTotalInput').value = d.totalAmount;
+            document.getElementById('debtPaidInput').value = d.paidAmount || 0;
+            document.getElementById('debtDueDayInput').value = d.dueDay || 0;
+            document.getElementById('debtColorInput').value = escColor(d.color || '#EF4444');
+          } else {
+            document.getElementById('debtModalTitle').textContent = 'Nueva deuda o préstamo';
+            document.getElementById('debtIdInput').value = '';
+            document.getElementById('debtKindSelect').value = 'owe';
+            document.getElementById('debtTitleInput').value = '';
+            document.getElementById('debtCreditorInput').value = '';
+            document.getElementById('debtTotalInput').value = '';
+            document.getElementById('debtPaidInput').value = 0;
+            document.getElementById('debtDueDayInput').value = 0;
+            document.getElementById('debtColorInput').value = '#EF4444';
+          }
+          document.getElementById('debtModalBackdrop').classList.add('open');
+        },
+
+        handleDebtSubmit() {
+          if (!Array.isArray(this.state.debts)) this.state.debts = [];
+          const id = document.getElementById('debtIdInput').value;
+          const kind = document.getElementById('debtKindSelect').value === 'owed' ? 'owed' : 'owe';
+          const title = document.getElementById('debtTitleInput').value.trim().slice(0, 50);
+          const creditor = document.getElementById('debtCreditorInput').value.trim().slice(0, 40);
+          const totalAmount = Math.max(100, Math.round(Number(document.getElementById('debtTotalInput').value) || 0));
+          const paidAmount = Math.max(0, Math.min(totalAmount, Math.round(Number(document.getElementById('debtPaidInput').value) || 0)));
+          const dueDay = Math.min(31, Math.max(0, Math.round(Number(document.getElementById('debtDueDayInput').value) || 0)));
+          const color = escColor(document.getElementById('debtColorInput').value);
+          if (!title) return;
+
+          const obj = { id: id || uid('debt'), kind, title, creditor, totalAmount, paidAmount, dueDay, color };
+          if (id) {
+            const idx = this.state.debts.findIndex((d) => d.id === id);
+            if (idx !== -1) this.state.debts[idx] = obj;
+          } else {
+            this.state.debts.unshift(obj);
+          }
+          this.saveState();
+          this.closeAllModals();
+          this.render();
+          this.showToast(id ? 'Registro actualizado' : 'Deuda / préstamo guardado', false);
+        },
+
+        openDebtPayModal(debtId) {
+          const d = (this.state.debts || []).find((x) => x.id === debtId);
+          if (!d) return;
+          const remaining = Math.max(0, (Number(d.totalAmount) || 0) - (Number(d.paidAmount) || 0));
+          if (remaining <= 0) {
+            this.showToast('Esta deuda ya está pagada al 100%', false);
+            return;
+          }
+          document.getElementById('debtPayIdInput').value = d.id;
+          document.getElementById('debtPayTitle').textContent = d.kind === 'owed' ? `Cobrar: ${d.title}` : `Abonar: ${d.title}`;
+          document.getElementById('debtPayMeta').textContent = `Pendiente: ${formatMoney(remaining, false)} de ${formatMoney(d.totalAmount, false)}`;
+          document.getElementById('debtPayAmountInput').value = remaining;
+          document.getElementById('debtPayAccountLabel').textContent = d.kind === 'owed' ? 'Cuenta donde entra el cobro' : 'Cuenta desde donde pagas';
+
+          const accSel = document.getElementById('debtPayAccountSelect');
+          const accOpts = this.state.accounts.map((a) => `<option value="${esc(a.id)}">${esc(a.name)} (${formatMoney(a.balance, false)})</option>`).join('');
+          accSel.innerHTML = accOpts + '<option value="">Solo actualizar saldo de deuda (sin movimiento)</option>';
+          document.getElementById('debtPayBackdrop').classList.add('open');
+        },
+
+        handleDebtPaySubmit() {
+          const id = document.getElementById('debtPayIdInput').value;
+          const d = (this.state.debts || []).find((x) => x.id === id);
+          if (!d) return;
+          const remaining = Math.max(0, (Number(d.totalAmount) || 0) - (Number(d.paidAmount) || 0));
+          const rawAmt = Math.round(Number(document.getElementById('debtPayAmountInput').value) || 0);
+          if (rawAmt <= 0) {
+            this.showToast('Ingresa un abono válido mayor a 0', false);
+            return;
+          }
+          const amt = Math.min(remaining, rawAmt);
+          const accId = document.getElementById('debtPayAccountSelect').value;
+
+          this.captureUndo('Abono deuda');
+          d.paidAmount = Math.min(d.totalAmount, (Number(d.paidAmount) || 0) + amt);
+
+          let createdTx = null;
+          if (accId) {
+            const cat = d.kind === 'owed'
+              ? (this.state.categories.find((c) => c.nature === 'ingreso') || this.state.categories[0])
+              : (this.state.categories.find((c) => c.id === 'cat_fijos') || this.state.categories[0]);
+            createdTx = {
+              id: uid('tx_debt'),
+              type: d.kind === 'owed' ? 'income' : 'expense',
+              amount: amt,
+              categoryId: cat ? cat.id : 'cat_fijos',
+              nature: d.kind === 'owed' ? 'ingreso' : 'necesario',
+              accountId: accId,
+              toAccountId: null,
+              note: (d.kind === 'owed' ? 'Cobro: ' : 'Abono deuda: ') + d.title,
+              date: todayISO(),
+              isOpening: false
+            };
+            this.state.transactions.unshift(createdTx);
+            this.recalculateAllAccountBalances();
+          }
+
+          this.saveState();
+          this.closeAllModals();
+          this.render();
+          if (createdTx) this.evaluateMovementNotifications(createdTx);
+          const newRem = Math.max(0, d.totalAmount - d.paidAmount);
+          this.showToast(newRem === 0 ? `¡${d.title} saldada al 100%!` : `Abono registrado (${formatMoney(amt, false)})`, true);
+        },
+
+        confirmDeleteDebt(debtId) {
+          const d = (this.state.debts || []).find((x) => x.id === debtId);
+          if (!d) return;
+          this.askConfirm(
+            'Eliminar registro',
+            `¿Deseas eliminar "${d.title}" de tu lista de deudas y préstamos?`,
+            'Sí, eliminar',
+            () => {
+              this.captureUndo('Eliminar deuda');
+              this.state.debts = this.state.debts.filter((x) => x.id !== debtId);
+              this.saveState();
+              this.render();
+              this.showToast('Registro eliminado', true);
+            }
+          );
+        },
+
         openCategoryModal(catId) {
           if (catId) {
             const c = this.state.categories.find((x) => x.id === catId);
@@ -3298,13 +4322,13 @@
             const cat = this.state.categories.find((c) => c.id === tx.categoryId);
             const acc = this.state.accounts.find((a) => a.id === tx.accountId);
             rows.push([
-              tx.date,
-              tx.type,
-              tx.nature || '',
-              cat ? cat.name : 'Transferencia',
-              acc ? acc.name : '',
-              '"' + String(tx.note || '').replace(/"/g, '""') + '"',
-              tx.type === 'expense' ? -Math.abs(tx.amount) : Math.abs(tx.amount)
+              csvCell(tx.date),
+              csvCell(tx.type),
+              csvCell(tx.nature || ''),
+              csvCell(cat ? cat.name : 'Transferencia'),
+              csvCell(acc ? acc.name : ''),
+              csvCell(tx.note || ''),
+              tx.type === 'expense' ? -Math.abs(Number(tx.amount) || 0) : Math.abs(Number(tx.amount) || 0)
             ]);
           });
           const csv = '\uFEFF' + rows.map((r) => r.join(',')).join('\n');
@@ -3319,13 +4343,19 @@
         },
 
         handleImportJSONFile(file) {
+          if (!file || file.size > MAX_JSON_BYTES) {
+            this.showToast('El archivo supera el límite permitido (máx. 5 MB)', false);
+            return;
+          }
           const reader = new FileReader();
           reader.onload = (ev) => {
             try {
               const parsed = JSON.parse(String(ev.target.result || ''));
               const valid = parsed &&
                 typeof parsed === 'object' &&
+                !Array.isArray(parsed) &&
                 parsed.settings &&
+                typeof parsed.settings === 'object' &&
                 Array.isArray(parsed.accounts) &&
                 Array.isArray(parsed.categories) &&
                 Array.isArray(parsed.transactions);
@@ -3391,7 +4421,14 @@
           const cleanName = (s.userName || '').trim();
           if (avatar) avatar.textContent = cleanName ? cleanName.charAt(0).toUpperCase() : 'M';
           if (brand) brand.textContent = s.appName || 'Mi dinero';
-          if (greeting) greeting.textContent = cleanName ? `Hola, ${cleanName}` : 'Tu resumen';
+          const tabTitles = {
+            overview: cleanName ? `Hola, ${cleanName}` : 'Tu resumen',
+            movements: 'Movimientos',
+            projects: 'Proyectos y Deudas',
+            analytics: 'Analítica',
+            settings: 'Ajustes'
+          };
+          if (greeting) greeting.textContent = tabTitles[this.activeTab] || 'Tu resumen';
           if (cycleBadge) cycleBadge.textContent = `Corte día ${s.cycleStartDay || 1}`;
 
           if (dateLabel) {
@@ -3428,28 +4465,57 @@
           else if (this.activeTab === 'settings') container.innerHTML = this.renderSettingsTab();
         },
 
+        matchesPeriod(isoDate, period) {
+          if (!isoDate) return false;
+          if (period === 'all') return true;
+          const s = String(isoDate);
+          if (period === 'month') return s.startsWith(getMonthKey());
+          if (period === 'prev_month') return s.startsWith(getPrevMonthKey());
+          if (period === '7d') return s >= offsetDateISO(6);
+          if (period === '3m') {
+            const d = new Date();
+            d.setDate(1);
+            d.setMonth(d.getMonth() - 2);
+            const cutIso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-01`;
+            return s >= cutIso;
+          }
+          return true;
+        },
+
         renderOverviewTab() {
           const m = this.getMetrics();
+          const h = this.getHealthScore();
           const hide = this.state.settings.privacyMode;
           const freeBadgeClass = m.freeBalance < 0 ? 'badge-danger' : (m.totalAccounts > 0 && m.freePct < 20 ? 'badge-warning' : 'badge-positive');
 
           const isFirstTime = this.state.accounts.length === 0 && this.state.transactions.length === 0;
           const setupBanner = isFirstTime ? `
             <div class="setup-banner">
-              <div style="min-width:0;">
-                <div style="font-size:14px;font-weight:700;">Tu app está en blanco y lista</div>
-                <div style="font-size:12.5px;color:var(--text-secondary);">Empieza creando tu primera cuenta (Efectivo, Nequi o Banco).</div>
+              <div style="display:flex;align-items:center;gap:12px;min-width:0;">
+                ${renderIllus('13_billetera_digital.jpg', 'illus-sm', 'Billetera digital')}
+                <div style="min-width:0;">
+                  <div style="font-size:14px;font-weight:700;">Tu app está en blanco y lista</div>
+                  <div style="font-size:12.5px;color:var(--text-secondary);">Empieza creando tu primera cuenta (Efectivo, Nequi o Banco).</div>
+                </div>
               </div>
-              <button type="button" class="primary-pill-btn tap-spring" style="height:36px;font-size:12.5px;" data-action="open-account-modal">+ Cuenta</button>
+              <button type="button" class="primary-pill-btn tap-spring" style="height:36px;font-size:12.5px;flex-shrink:0;" data-action="open-account-modal">+ Cuenta</button>
             </div>
           ` : '';
 
           const quickHtml = this.state.quickButtons.length === 0
             ? `<div class="empty-guide-card">
+                ${renderIllus('12_suscripciones_recurrentes.jpg', 'illus-empty', 'Accesos rápidos y recurrentes')}
                 <p style="margin:0 0 10px;font-size:13px;color:var(--text-secondary);">Crea accesos de 1 toque para tus gastos o ingresos más repetidos (café, pasaje, almuerzo).</p>
                 <button type="button" class="filter-pill active tap-spring" data-action="open-qb-modal">+ Crear botón rápido</button>
               </div>`
-            : `<div class="quick-grid">
+            : `<div class="surface-card section-visual-banner" style="padding:10px 12px;margin-bottom:10px;">
+                ${renderIllus('12_suscripciones_recurrentes.jpg', 'illus-sm', 'Accesos rápidos')}
+                <div style="min-width:0;flex:1;">
+                  <div style="font-size:13px;font-weight:700;">Atajos frecuentes (1 toque)</div>
+                  <div style="font-size:11.5px;color:var(--text-secondary);">Registra tus gastos o ingresos diarios al instante.</div>
+                </div>
+              </div>
+              <div class="quick-grid">
                 ${this.state.quickButtons.map((qb) => {
                   const cat = this.state.categories.find((c) => c.id === qb.categoryId);
                   const acc = this.state.accounts.find((a) => a.id === qb.accountId);
@@ -3476,10 +4542,18 @@
 
           const accountsHtml = this.state.accounts.length === 0
             ? `<div class="empty-guide-card">
+                ${renderIllus('13_billetera_digital.jpg', 'illus-empty', 'Cuentas y bolsillos')}
                 <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-secondary);">Aún no tienes cuentas agregadas. Agrega dónde guardas tu dinero (Efectivo, Nequi, Bancolombia, etc.).</p>
                 <button type="button" class="primary-pill-btn tap-spring" data-action="open-account-modal">+ Agregar primera cuenta</button>
               </div>`
-            : `<div class="accounts-grid">
+            : `<div class="surface-card section-visual-banner" style="padding:10px 12px;margin-bottom:10px;">
+                ${renderIllus('13_billetera_digital.jpg', 'illus-sm', 'Cuentas y bolsillos')}
+                <div style="min-width:0;flex:1;">
+                  <div style="font-size:13px;font-weight:700;">Total en cuentas: <span class="tabular">${formatMoney(m.totalAccounts, hide)}</span></div>
+                  <div style="font-size:11.5px;color:var(--text-secondary);">Toca cualquier bolsillo para ajustar o editar su saldo.</div>
+                </div>
+              </div>
+              <div class="accounts-grid">
                 ${this.state.accounts.map((acc) => {
                   const col = escColor(acc.color);
                   return `
@@ -3495,23 +4569,30 @@
                 }).join('')}
               </div>`;
 
-          const todayDay = new Date().getDate();
           const remindersHtml = this.state.reminders.length === 0
             ? `<div class="empty-guide-card">
+                ${renderIllus('11_pagos_y_facturas.jpg', 'illus-empty', 'Pagos fijos y facturas')}
                 <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-secondary);">Agrega tus pagos fijos del mes (arriendo, internet, plan móvil) para descontarlos de tu saldo libre y recibir alertas antes de que venzan.</p>
                 <button type="button" class="primary-pill-btn tap-spring" data-action="open-reminder-modal">+ Agregar pago fijo</button>
               </div>`
-            : `<div class="grouped-list">
+            : `<div class="surface-card section-visual-banner" style="padding:10px 12px;margin-bottom:10px;">
+                ${renderIllus('11_pagos_y_facturas.jpg', 'illus-sm', 'Pagos fijos')}
+                <div style="min-width:0;flex:1;">
+                  <div style="font-size:13px;font-weight:700;">Pendiente este ciclo: <span class="tabular" style="color:var(--danger);">${formatMoney(m.pendingFixed, hide)}</span></div>
+                  <div style="font-size:11.5px;color:var(--text-secondary);">Marca el círculo cuando pagues para descontar de tu cuenta.</div>
+                </div>
+              </div>
+              <div class="grouped-list">
                 ${this.state.reminders.map((rem) => {
                   const acc = this.state.accounts.find((a) => a.id === rem.accountId);
-                  const diff = rem.dueDay - todayDay;
+                  const diff = this.getDaysUntilDue(rem.dueDay);
                   let dueLabel = `Día ${rem.dueDay}`;
                   let dueColor = 'var(--text-secondary)';
                   if (rem.paidThisCycle) {
                     dueLabel = 'Pagado este ciclo';
                     dueColor = 'var(--positive)';
                   } else if (diff < 0) {
-                    dueLabel = `Vencido (día ${rem.dueDay})`;
+                    dueLabel = `Vencido (${Math.abs(diff)}d • día ${rem.dueDay})`;
                     dueColor = 'var(--danger)';
                   } else if (diff <= (rem.notifyDaysBefore !== undefined ? rem.notifyDaysBefore : 3)) {
                     dueLabel = diff === 0 ? 'Vence hoy' : `Vence en ${diff} d`;
@@ -3547,21 +4628,36 @@
           const visibleTxs = this.state.transactions.filter((t) => !t.isOpening).slice(0, 6);
           const recentTxHtml = visibleTxs.length === 0
             ? `<div class="empty-guide-card">
+                ${renderIllus('03_flujo_de_caja.jpg', 'illus-empty', 'Movimientos recientes')}
                 <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-secondary);">Aún no hay movimientos registrados.</p>
                 <button type="button" class="primary-pill-btn tap-spring" data-action="open-tx-modal" data-type="expense">+ Registrar primer movimiento</button>
               </div>`
             : `<div class="grouped-list">${visibleTxs.map((tx) => this.renderTxRow(tx, false)).join('')}</div>`;
 
+          const ringR = 27;
+          const ringC = 2 * Math.PI * ringR;
+          const ringOffset = ringC - (ringC * (h.hasData ? h.score : 0)) / 100;
+
           return `
             ${setupBanner}
 
             <section class="liquid-card" aria-label="Saldo Disponible Real">
-              <div class="card-header-line">
-                <span class="card-eyebrow">Saldo Disponible Real (Libre Hoy)</span>
-                <span class="badge-pill ${freeBadgeClass} tabular">${hide ? '••%' : m.freePct + '% libre'}</span>
+              <div class="card-visual-head" style="margin-bottom:10px;">
+                <div style="min-width:0;flex:1;">
+                  <div class="card-header-line" style="margin-bottom:4px;">
+                    <span class="card-eyebrow">Saldo Disponible Real (Libre Hoy)</span>
+                    <span class="badge-pill ${freeBadgeClass} tabular">${hide ? '••%' : m.freePct + '% libre'}</span>
+                  </div>
+                  <div class="hero-balance tabular" style="margin:2px 0 4px;">${formatMoney(m.freeBalance, hide)}</div>
+                </div>
+                ${renderIllus('14_balance_positivo.jpg', 'illus-hero', 'Balance disponible')}
               </div>
-              <div class="hero-balance tabular">${formatMoney(m.freeBalance, hide)}</div>
-              <p class="hero-helper">Cuentas menos proyectos apartados y pagos fijos pendientes.</p>
+              <div class="safe-daily-pill tabular">
+                <span>Presupuesto diario seguro:</span>
+                <strong>${m.freeBalance > 0 ? formatMoney(m.safeDailySpend, hide) + '/día' : '$0/día'}</strong>
+                <span style="opacity:0.75;">(${m.cycleDaysLeft}d al corte)</span>
+              </div>
+              <p class="hero-helper" style="margin-bottom:10px;">Cuentas menos proyectos apartados y pagos fijos pendientes.</p>
               <div class="hero-triple-grid">
                 <div class="mini-stat-box">
                   <div class="mini-stat-label">Cuentas</div>
@@ -3578,21 +4674,41 @@
               </div>
             </section>
 
-            <section class="surface-card" aria-label="Ganancia Diaria">
-              <div class="card-header-line">
-                <div style="display:flex;align-items:center;gap:8px;">
-                  <div class="squircle-icon" style="background:var(--positive-soft);color:var(--positive);">
-                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
-                      <polyline points="17 6 23 6 23 12"/>
-                    </svg>
+            <section class="surface-card" aria-label="Índice de Salud Financiera">
+              <div class="card-visual-head">
+                ${renderIllus('07_salud_financiera.jpg', 'illus-md', 'Salud financiera')}
+                <div style="min-width:0;flex:1;">
+                  <div class="card-header-line" style="margin-bottom:3px;">
+                    <span style="font-size:15px;font-weight:700;">Salud Financiera</span>
+                    <span class="badge-pill ${h.badgeClass}">${esc(h.label)}</span>
                   </div>
-                  <span style="font-size:15px;font-weight:700;">Ganancia Diaria</span>
+                  <p style="margin:0;font-size:12.5px;color:var(--text-secondary);line-height:1.35;">
+                    ${esc(h.tips[0] || '')}
+                  </p>
                 </div>
-                <button type="button" class="badge-pill badge-positive tap-spring" data-action="open-tx-modal" data-type="income">+ Sumar ganancia</button>
+                <div class="health-ring-wrap" aria-label="Puntaje ${h.score} de 100">
+                  <svg class="health-ring-svg" viewBox="0 0 68 68">
+                    <circle cx="34" cy="34" r="${ringR}" fill="none" stroke="var(--bg-fill-secondary)" stroke-width="6"></circle>
+                    <circle cx="34" cy="34" r="${ringR}" fill="none" stroke="${h.color}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${ringC.toFixed(1)}" stroke-dashoffset="${ringOffset.toFixed(1)}"></circle>
+                  </svg>
+                  <span class="health-ring-score tabular">${h.hasData ? h.score : '—'}</span>
+                </div>
+              </div>
+            </section>
+
+            <section class="surface-card" aria-label="Ganancia Diaria">
+              <div class="card-visual-head" style="margin-bottom:8px;">
+                <div style="display:flex;align-items:center;gap:11px;min-width:0;">
+                  ${renderIllus('01_crecimiento_ingresos.jpg', 'illus-md', 'Crecimiento de ingresos')}
+                  <div style="min-width:0;">
+                    <div style="font-size:15px;font-weight:700;">Ganancia Diaria</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">Ingresos y meta del día</div>
+                  </div>
+                </div>
+                <button type="button" class="badge-pill badge-positive tap-spring" data-action="open-tx-modal" data-type="income">+ Sumar</button>
               </div>
 
-              <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:8px;">
+              <div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;">
                 <div>
                   <div style="font-size:12px;color:var(--text-secondary);">Ganancia Bruta Hoy</div>
                   <div class="tabular" style="font-size:24px;font-weight:800;color:var(--positive);letter-spacing:-0.02em;">+${formatMoney(m.todayIncome, hide)}</div>
@@ -3617,7 +4733,7 @@
               <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding-top:10px;border-top:0.5px solid var(--separator);font-size:12.5px;">
                 <span class="tabular" style="color:var(--text-secondary);">Gasto Hoy: <strong style="color:var(--danger);">-${formatMoney(m.todayExpense, hide)}</strong></span>
                 <button type="button" class="link-btn" data-action="nav-tab" data-tab="analytics">
-                  <span>Curva 7 días</span>
+                  <span>Ver Analítica</span>
                   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
                 </button>
               </div>
@@ -3702,6 +4818,16 @@
         },
 
         renderMovementsTab() {
+          const periods = [
+            { id: 'month', label: 'Este mes' },
+            { id: 'prev_month', label: 'Mes pasado' },
+            { id: '7d', label: 'Últimos 7d' },
+            { id: 'all', label: 'Todo' }
+          ];
+          const periodPills = periods.map((p) =>
+            `<button type="button" class="filter-pill ${this.movPeriod === p.id ? 'active' : ''}" data-action="set-mov-period" data-period="${p.id}">${p.label}</button>`
+          ).join('');
+
           const filters = [
             { id: 'all', label: 'Todos' },
             { id: 'expense', label: 'Gastos' },
@@ -3715,6 +4841,7 @@
           ).join('');
 
           return `
+            <div class="filter-scroll" style="margin-bottom:8px;">${periodPills}</div>
             <div class="form-group">
               <input type="search" id="movSearchInput" class="input-field" value="${esc(this.movSearch)}" placeholder="Buscar por nota o concepto..." aria-label="Buscar movimientos" />
             </div>
@@ -3724,31 +4851,89 @@
         },
 
         getFilteredMovementsHtml() {
+          const hide = this.state.settings.privacyMode;
           const q = (this.movSearch || '').toLowerCase().trim();
-          const list = this.state.transactions.filter((tx) => {
-            if (tx.isOpening) return false;
-            if (this.movFilter === 'expense' && tx.type !== 'expense') return false;
-            if (this.movFilter === 'income' && tx.type !== 'income') return false;
-            if (this.movFilter === 'transfer' && tx.type !== 'transfer') return false;
-            if (this.movFilter === 'hormiga' && tx.nature !== 'hormiga') return false;
-            if (this.movFilter === 'necesario' && tx.nature !== 'necesario') return false;
-            if (q) {
-              const cat = this.state.categories.find((c) => c.id === tx.categoryId);
-              const hay = `${tx.note || ''} ${cat ? cat.name : ''}`.toLowerCase();
-              if (!hay.includes(q)) return false;
-            }
-            return true;
+          const list = this.state.transactions
+            .filter((tx) => {
+              if (tx.isOpening) return false;
+              if (!this.matchesPeriod(tx.date, this.movPeriod)) return false;
+              if (this.movFilter === 'expense' && tx.type !== 'expense') return false;
+              if (this.movFilter === 'income' && tx.type !== 'income') return false;
+              if (this.movFilter === 'transfer' && tx.type !== 'transfer') return false;
+              if (this.movFilter === 'hormiga' && tx.nature !== 'hormiga') return false;
+              if (this.movFilter === 'necesario' && tx.nature !== 'necesario') return false;
+              if (q) {
+                const cat = this.state.categories.find((c) => c.id === tx.categoryId);
+                const hay = `${tx.note || ''} ${cat ? cat.name : ''}`.toLowerCase();
+                if (!hay.includes(q)) return false;
+              }
+              return true;
+            })
+            .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')));
+
+          let sumInc = 0;
+          let sumExp = 0;
+          list.forEach((tx) => {
+            const amt = Number(tx.amount) || 0;
+            if (tx.type === 'income') sumInc += amt;
+            else if (tx.type === 'expense') sumExp += amt;
           });
+          const net = sumInc - sumExp;
+
+          const cashflowCard = `
+            <section class="liquid-card" style="padding:14px 16px;">
+              <div class="card-visual-head" style="margin-bottom:10px;">
+                <div style="min-width:0;flex:1;">
+                  <div class="card-eyebrow">Flujo de Caja del Filtro (${list.length} mov.)</div>
+                  <div class="tabular" style="font-size:22px;font-weight:800;margin-top:2px;color:${net >= 0 ? 'var(--positive)' : 'var(--danger)'};">${formatSignedMoney(net, hide)}</div>
+                </div>
+                ${renderIllus('03_flujo_de_caja.jpg', 'illus-md', 'Flujo de caja')}
+              </div>
+              <div class="hero-triple-grid">
+                <div class="mini-stat-box">
+                  <div class="mini-stat-label">Entradas</div>
+                  <div class="mini-stat-val tabular" style="color:var(--positive);">+${formatMoney(sumInc, hide)}</div>
+                </div>
+                <div class="mini-stat-box">
+                  <div class="mini-stat-label">Salidas</div>
+                  <div class="mini-stat-val tabular" style="color:var(--danger);">-${formatMoney(sumExp, hide)}</div>
+                </div>
+                <div class="mini-stat-box">
+                  <div class="mini-stat-label">Neto</div>
+                  <div class="mini-stat-val tabular">${formatSignedMoney(net, hide)}</div>
+                </div>
+              </div>
+            </section>
+          `;
 
           if (list.length === 0) {
             return `
+              ${cashflowCard}
               <div class="empty-guide-card">
-                <p style="margin:0 0 10px;font-size:14px;color:var(--text-secondary);">No hay movimientos registrados todavía.</p>
+                ${renderIllus('03_flujo_de_caja.jpg', 'illus-empty', 'Sin movimientos')}
+                <p style="margin:0 0 10px;font-size:14px;color:var(--text-secondary);">No hay movimientos para este filtro o período.</p>
                 <button type="button" class="primary-pill-btn tap-spring" data-action="open-tx-modal" data-type="expense">+ Registrar movimiento</button>
               </div>
             `;
           }
-          return `<div class="grouped-list">${list.map((tx) => this.renderTxRow(tx, true)).join('')}</div>`;
+
+          const groups = {};
+          const order = [];
+          list.forEach((tx) => {
+            const key = tx.date || todayISO();
+            if (!groups[key]) {
+              groups[key] = [];
+              order.push(key);
+            }
+            groups[key].push(tx);
+          });
+
+          const groupedHtml = order.map((dateKey) => `
+            <div class="date-group-header">${esc(formatGroupDateLabel(dateKey))}</div>
+            <div class="grouped-list">${groups[dateKey].map((tx) => this.renderTxRow(tx, true)).join('')}</div>
+          `).join('');
+
+          return `${cashflowCard}${groupedHtml}`;
         },
 
         renderMovementsListOnly() {
@@ -3760,20 +4945,23 @@
           const hide = this.state.settings.privacyMode;
           const m = this.getMetrics();
           const availableToReserve = Math.max(0, m.totalAccounts - m.totalProjects);
+          const debts = this.state.debts || [];
 
           const projectsHtml = this.state.projects.length === 0
             ? `<div class="empty-guide-card">
+                ${renderIllus('08_metas_financieras.jpg', 'illus-empty', 'Metas financieras')}
                 <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-secondary);">Crea huchas o proyectos para apartar dinero sin gastarlo por accidente.</p>
                 <button type="button" class="primary-pill-btn tap-spring" data-action="open-project-modal">+ Crear primer proyecto</button>
               </div>`
             : this.state.projects.map((p) => {
                 const pct = p.target > 0 ? Math.min(100, Math.round((p.saved / p.target) * 100)) : 0;
+                const remaining = Math.max(0, (Number(p.target) || 0) - (Number(p.saved) || 0));
                 const col = escColor(p.color);
                 return `
                   <div class="surface-card">
                     <div class="card-header-line">
                       <span style="font-size:16px;font-weight:700;">${esc(p.name)}</span>
-                      <span class="badge-pill badge-accent tabular">${pct}%</span>
+                      <span class="badge-pill ${pct >= 100 ? 'badge-positive' : 'badge-accent'} tabular">${pct >= 100 ? '¡Meta lograda!' : pct + '%'}</span>
                     </div>
                     <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text-secondary);margin-top:4px;">
                       <span class="tabular">Apartado: <strong style="color:var(--text-primary);">${formatMoney(p.saved, hide)}</strong></span>
@@ -3782,10 +4970,12 @@
                     <div class="progress-track">
                       <div class="progress-fill" style="width:${pct}%;background:${col};"></div>
                     </div>
-                    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+                    <div style="font-size:12px;color:var(--text-secondary);margin-bottom:8px;" class="tabular">
+                      ${remaining > 0 ? `Te faltan <strong>${formatMoney(remaining, hide)}</strong> para completar esta meta.` : '¡Meta alcanzada! Puedes mantenerlo apartado o usarlo.'}
+                    </div>
+                    <div style="display:flex;gap:7px;flex-wrap:wrap;">
+                      <button type="button" class="filter-pill active tap-spring" data-action="open-project-fund" data-id="${esc(p.id)}">Aportar / Retirar</button>
                       <button type="button" class="filter-pill tap-spring" data-action="fund-project" data-id="${esc(p.id)}" data-delta="20000">+ $20k</button>
-                      <button type="button" class="filter-pill tap-spring" data-action="fund-project" data-id="${esc(p.id)}" data-delta="50000">+ $50k</button>
-                      <button type="button" class="filter-pill tap-spring" data-action="fund-project" data-id="${esc(p.id)}" data-delta="-20000">- $20k</button>
                       <button type="button" class="filter-pill tap-spring" data-action="open-project-modal" data-id="${esc(p.id)}">Editar</button>
                       <button type="button" class="filter-pill tap-spring" style="color:var(--danger);" data-action="delete-project" data-id="${esc(p.id)}">Eliminar</button>
                     </div>
@@ -3793,41 +4983,122 @@
                 `;
               }).join('');
 
-          const now = new Date();
-          const ym = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`;
-          const budgetsHtml = this.state.categories
-            .filter((c) => c.monthlyBudget > 0)
-            .map((cat) => {
-              const spent = this.state.transactions
-                .filter((tx) => !tx.isOpening && tx.type === 'expense' && tx.categoryId === cat.id && String(tx.date).startsWith(ym))
-                .reduce((s, tx) => s + (Number(tx.amount) || 0), 0);
-              const pct = Math.min(100, Math.round((spent / cat.monthlyBudget) * 100));
-              const barColor = pct >= 100 ? 'var(--danger)' : (pct >= 75 ? 'var(--warning)' : 'var(--positive)');
-              return `
-                <div class="surface-card">
-                  <div class="card-header-line">
-                    <span style="font-weight:700;font-size:14.5px;">${esc(cat.name)}</span>
-                    <span class="tabular" style="font-size:12.5px;font-weight:700;color:${barColor};">${pct}%</span>
+          const debtsHtml = debts.length === 0
+            ? `<div class="empty-guide-card">
+                ${renderIllus('10_deudas_y_creditos.jpg', 'illus-empty', 'Control de deudas y créditos')}
+                <p style="margin:0 0 10px;font-size:13.5px;color:var(--text-secondary);">Registra tarjetas, préstamos que debes o dinero que te deben para ver tu patrimonio neto real.</p>
+                <button type="button" class="primary-pill-btn tap-spring" data-action="open-debt-modal">+ Registrar deuda / préstamo</button>
+              </div>`
+            : `
+              <div class="surface-card" style="padding:14px 16px;margin-bottom:10px;">
+                <div class="card-visual-head" style="margin-bottom:10px;">
+                  <div style="min-width:0;flex:1;">
+                    <div class="card-eyebrow">Resumen de Deudas y Patrimonio</div>
+                    <div class="tabular" style="font-size:21px;font-weight:800;margin-top:2px;">${formatMoney(m.netWorth, hide)}</div>
+                    <div style="font-size:11.5px;color:var(--text-secondary);">Patrimonio neto real (Cuentas − Deudas + Por cobrar)</div>
                   </div>
-                  <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--text-secondary);">
-                    <span class="tabular">Gastado: ${formatMoney(spent, hide)}</span>
-                    <span class="tabular">Tope: ${formatMoney(cat.monthlyBudget, hide)}</span>
+                  ${renderIllus('10_deudas_y_creditos.jpg', 'illus-md', 'Deudas y créditos')}
+                </div>
+                <div class="hero-triple-grid">
+                  <div class="mini-stat-box">
+                    <div class="mini-stat-label">Debo</div>
+                    <div class="mini-stat-val tabular" style="color:var(--danger);">${formatMoney(m.totalDebtOwe, hide)}</div>
                   </div>
-                  <div class="progress-track">
-                    <div class="progress-fill" style="width:${pct}%;background:${barColor};"></div>
+                  <div class="mini-stat-box">
+                    <div class="mini-stat-label">Me deben</div>
+                    <div class="mini-stat-val tabular" style="color:var(--positive);">${formatMoney(m.totalDebtOwed, hide)}</div>
+                  </div>
+                  <div class="mini-stat-box">
+                    <div class="mini-stat-label">Patrimonio</div>
+                    <div class="mini-stat-val tabular">${formatMoney(m.netWorth, hide)}</div>
                   </div>
                 </div>
-              `;
-            }).join('');
+              </div>
+              ${debts.map((d) => {
+                const rem = Math.max(0, (Number(d.totalAmount) || 0) - (Number(d.paidAmount) || 0));
+                const pct = d.totalAmount > 0 ? Math.min(100, Math.round((d.paidAmount / d.totalAmount) * 100)) : 0;
+                const isOwed = d.kind === 'owed';
+                const col = escColor(d.color || (isOwed ? '#10B981' : '#EF4444'));
+                return `
+                  <div class="surface-card">
+                    <div class="card-header-line">
+                      <div style="min-width:0;">
+                        <div style="font-size:15.5px;font-weight:700;">${esc(d.title)}</div>
+                        <div style="font-size:12px;color:var(--text-secondary);">${esc(d.creditor || (isOwed ? 'Por cobrar' : 'Por pagar'))}${d.dueDay > 0 ? ' • Cuota día ' + d.dueDay : ''}</div>
+                      </div>
+                      <span class="badge-pill ${isOwed ? 'debt-badge-owed' : 'debt-badge-owe'}">${isOwed ? 'Me deben' : 'Debo'}</span>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--text-secondary);margin-top:6px;">
+                      <span class="tabular">Pendiente: <strong style="color:var(--text-primary);">${formatMoney(rem, hide)}</strong></span>
+                      <span class="tabular">Pagado: ${formatMoney(d.paidAmount, hide)} / ${formatMoney(d.totalAmount, hide)} (${pct}%)</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-fill" style="width:${pct}%;background:${col};"></div>
+                    </div>
+                    <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:8px;">
+                      ${rem > 0 ? `<button type="button" class="filter-pill active tap-spring" data-action="open-debt-pay" data-id="${esc(d.id)}">${isOwed ? 'Registrar cobro' : 'Registrar abono'}</button>` : '<span class="badge-pill badge-positive">Saldada 100%</span>'}
+                      <button type="button" class="filter-pill tap-spring" data-action="open-debt-modal" data-id="${esc(d.id)}">Editar</button>
+                      <button type="button" class="filter-pill tap-spring" style="color:var(--danger);" data-action="delete-debt" data-id="${esc(d.id)}">Eliminar</button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            `;
+
+          const ym = getMonthKey();
+          const budgetedCats = this.state.categories.filter((c) => c.monthlyBudget > 0);
+          const budgetsHtml = budgetedCats.length === 0
+            ? `<div class="empty-guide-card">
+                ${renderIllus('04_presupuesto_mensual.jpg', 'illus-empty', 'Presupuesto mensual')}
+                <p style="margin:0 0 10px;font-size:13px;color:var(--text-secondary);">Asigna un tope mensual a cualquier categoría desde Ajustes para activar el semáforo y las alertas automáticas.</p>
+                <button type="button" class="filter-pill active tap-spring" data-action="nav-tab" data-tab="settings">Configurar topes</button>
+              </div>`
+            : `
+              <div class="surface-card section-visual-banner" style="padding:10px 12px;margin-bottom:10px;">
+                ${renderIllus('04_presupuesto_mensual.jpg', 'illus-sm', 'Presupuestos del mes')}
+                <div style="min-width:0;flex:1;">
+                  <div style="font-size:13px;font-weight:700;">Control mensual activo (${budgetedCats.length} categorías)</div>
+                  <div style="font-size:11.5px;color:var(--text-secondary);">Te avisamos al llegar al 80% y al 100% del tope.</div>
+                </div>
+              </div>
+              ${budgetedCats.map((cat) => {
+                const spent = this.state.transactions
+                  .filter((tx) => !tx.isOpening && tx.type === 'expense' && tx.categoryId === cat.id && String(tx.date).startsWith(ym))
+                  .reduce((s, tx) => s + (Number(tx.amount) || 0), 0);
+                const pct = Math.min(100, Math.round((spent / cat.monthlyBudget) * 100));
+                const diff = cat.monthlyBudget - spent;
+                const barColor = spent >= cat.monthlyBudget ? 'var(--danger)' : (pct >= 75 ? 'var(--warning)' : 'var(--positive)');
+                return `
+                  <div class="surface-card">
+                    <div class="card-header-line">
+                      <span style="font-weight:700;font-size:14.5px;">${esc(cat.name)}</span>
+                      <span class="tabular" style="font-size:12.5px;font-weight:700;color:${barColor};">${Math.round((spent / cat.monthlyBudget) * 100)}%</span>
+                    </div>
+                    <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--text-secondary);">
+                      <span class="tabular">Gastado: ${formatMoney(spent, hide)}</span>
+                      <span class="tabular">${diff >= 0 ? 'Quedan ' + formatMoney(diff, hide) : 'Excedido ' + formatMoney(Math.abs(diff), hide)}</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-fill" style="width:${pct}%;background:${barColor};"></div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            `;
 
           return `
             <div class="liquid-card">
-              <div class="card-header-line">
-                <span class="card-eyebrow">Disponible para apartar en proyectos</span>
-                <button type="button" class="badge-pill badge-accent tap-spring" data-action="open-project-modal">+ Nuevo proyecto</button>
+              <div class="card-visual-head">
+                <div style="min-width:0;flex:1;">
+                  <div class="card-header-line" style="margin-bottom:4px;">
+                    <span class="card-eyebrow">Disponible para apartar</span>
+                    <button type="button" class="badge-pill badge-accent tap-spring" data-action="open-project-modal">+ Nuevo proyecto</button>
+                  </div>
+                  <div class="hero-balance tabular" style="font-size:28px;">${formatMoney(availableToReserve, hide)}</div>
+                  <p class="hero-helper" style="margin-bottom:0;">Apartado en huchas: <strong>${formatMoney(m.totalProjects, hide)}</strong></p>
+                </div>
+                ${renderIllus('08_metas_financieras.jpg', 'illus-hero', 'Metas y proyectos')}
               </div>
-              <div class="hero-balance tabular" style="font-size:30px;">${formatMoney(availableToReserve, hide)}</div>
-              <p class="hero-helper" style="margin-bottom:0;">Total apartado en huchas: <strong>${formatMoney(m.totalProjects, hide)}</strong> (respaldado por tus cuentas reales).</p>
             </div>
 
             <div class="section-head">
@@ -3836,38 +5107,136 @@
             ${projectsHtml}
 
             <div class="section-head">
+              <h2 class="section-title">Control de Deudas y Préstamos</h2>
+              <button type="button" class="link-btn" data-action="open-debt-modal">+ Nueva</button>
+            </div>
+            ${debtsHtml}
+
+            <div class="section-head">
               <h2 class="section-title">Presupuestos del Mes (Semáforo)</h2>
               <button type="button" class="link-btn" data-action="nav-tab" data-tab="settings">Configurar topes</button>
             </div>
-            ${budgetsHtml || '<div class="empty-guide-card"><p style="margin:0;font-size:13px;color:var(--text-secondary);">Asigna un tope mensual a cualquier categoría desde Ajustes para activar el semáforo y las notificaciones automáticas.</p></div>'}
+            ${budgetsHtml}
           `;
         },
 
         renderAnalyticsTab() {
           const hide = this.state.settings.privacyMode;
-          const now = new Date();
-          const ym = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}`;
+          const period = this.analyticsPeriod || 'month';
+          const periods = [
+            { id: 'month', label: 'Este mes' },
+            { id: 'prev_month', label: 'Mes pasado' },
+            { id: '3m', label: 'Últimos 3 meses' },
+            { id: 'all', label: 'Histórico' }
+          ];
+          const periodPills = periods.map((p) =>
+            `<button type="button" class="filter-pill ${period === p.id ? 'active' : ''}" data-action="set-analytics-period" data-period="${p.id}">${p.label}</button>`
+          ).join('');
 
-          let monthIncome = 0;
-          let monthExpense = 0;
+          let periodIncome = 0;
+          let periodExpense = 0;
           let hormigaTotal = 0;
           let necesarioTotal = 0;
           let ocioTotal = 0;
+          const catTotals = {};
 
           this.state.transactions.forEach((tx) => {
-            if (tx.isOpening || !String(tx.date).startsWith(ym)) return;
+            if (tx.isOpening || !this.matchesPeriod(tx.date, period)) return;
             const amt = Number(tx.amount) || 0;
-            if (tx.type === 'income') monthIncome += amt;
+            if (tx.type === 'income') periodIncome += amt;
             if (tx.type === 'expense') {
-              monthExpense += amt;
+              periodExpense += amt;
               if (tx.nature === 'hormiga') hormigaTotal += amt;
               else if (tx.nature === 'necesario') necesarioTotal += amt;
               else ocioTotal += amt;
+              const cid = tx.categoryId || 'other';
+              catTotals[cid] = (catTotals[cid] || 0) + amt;
             }
           });
 
-          const hormigaPct = monthExpense > 0 ? Math.round((hormigaTotal / monthExpense) * 100) : 0;
+          const netPeriod = periodIncome - periodExpense;
+          const savingsRate = periodIncome > 0 ? Math.round((netPeriod / periodIncome) * 100) : 0;
+          const hormigaPct = periodExpense > 0 ? Math.round((hormigaTotal / periodExpense) * 100) : 0;
+          const hormigaAnnual = hormigaTotal * 12;
 
+          // Distribución por categoría (Dona SVG)
+          const catEntries = Object.keys(catTotals)
+            .map((cid) => {
+              const cat = this.state.categories.find((c) => c.id === cid);
+              return {
+                name: cat ? cat.name : 'Otros',
+                color: escColor(cat ? cat.color : '#64748B'),
+                amount: catTotals[cid]
+              };
+            })
+            .filter((x) => x.amount > 0)
+            .sort((a, b) => b.amount - a.amount);
+
+          const r = 46;
+          const circ = 2 * Math.PI * r;
+          let offsetAcc = 0;
+          const donutSegments = catEntries.map((item) => {
+            const frac = periodExpense > 0 ? item.amount / periodExpense : 0;
+            const len = Math.max(2, frac * circ);
+            const seg = `<circle cx="66" cy="66" r="${r}" fill="none" stroke="${item.color}" stroke-width="18" stroke-dasharray="${len.toFixed(2)} ${(circ - len).toFixed(2)}" stroke-dashoffset="${(-offsetAcc).toFixed(2)}"></circle>`;
+            offsetAcc += frac * circ;
+            return seg;
+          }).join('');
+
+          const donutHtml = catEntries.length === 0
+            ? `<div style="text-align:center;padding:12px 0;font-size:13px;color:var(--text-secondary);">Registra gastos en este período para ver la distribución gráfica.</div>`
+            : `<div class="donut-wrap">
+                <div class="donut-svg-box">
+                  <svg width="132" height="132" viewBox="0 0 132 132" style="transform:rotate(-90deg);">
+                    <circle cx="66" cy="66" r="${r}" fill="none" stroke="var(--bg-fill-secondary)" stroke-width="18"></circle>
+                    ${donutSegments}
+                  </svg>
+                  <div class="donut-center-text">
+                    <div style="font-size:10px;color:var(--text-tertiary);font-weight:700;">GASTO</div>
+                    <div class="tabular" style="font-size:12.5px;font-weight:800;">${formatMoney(periodExpense, hide)}</div>
+                  </div>
+                </div>
+                <div class="donut-legend">
+                  ${catEntries.slice(0, 5).map((item) => {
+                    const pct = periodExpense > 0 ? Math.round((item.amount / periodExpense) * 100) : 0;
+                    return `
+                      <div class="donut-legend-row">
+                        <div class="donut-legend-top">
+                          <span style="display:flex;align-items:center;gap:6px;min-width:0;">
+                            <span class="donut-dot" style="background:${item.color};"></span>
+                            <span style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(item.name)}</span>
+                          </span>
+                          <span class="tabular" style="font-weight:700;flex-shrink:0;">${pct}% • ${formatMoney(item.amount, hide)}</span>
+                        </div>
+                        <div class="progress-track" style="height:5px;margin:2px 0 0;">
+                          <div class="progress-fill" style="width:${pct}%;background:${item.color};"></div>
+                        </div>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              </div>`;
+
+          // Comparativa mes actual vs mes anterior
+          const ymCur = getMonthKey();
+          const ymPrev = getPrevMonthKey();
+          let curMInc = 0, curMExp = 0, prevMInc = 0, prevMExp = 0;
+          this.state.transactions.forEach((tx) => {
+            if (tx.isOpening) return;
+            const d = String(tx.date || '');
+            const amt = Number(tx.amount) || 0;
+            if (d.startsWith(ymCur)) {
+              if (tx.type === 'income') curMInc += amt;
+              if (tx.type === 'expense') curMExp += amt;
+            } else if (d.startsWith(ymPrev)) {
+              if (tx.type === 'income') prevMInc += amt;
+              if (tx.type === 'expense') prevMExp += amt;
+            }
+          });
+          const expDeltaPct = prevMExp > 0 ? Math.round(((curMExp - prevMExp) / prevMExp) * 100) : 0;
+          const incDeltaPct = prevMInc > 0 ? Math.round(((curMInc - prevMInc) / prevMInc) * 100) : 0;
+
+          // Curva 7 días
           const days = [];
           let maxVal = 1;
           for (let i = 6; i >= 0; i--) {
@@ -3893,31 +5262,135 @@
             return `
               <div class="bar-col">
                 <div class="bar-pair">
-                  <div class="bar-stick" style="height:${hInc}px;background:var(--positive);" title="Ganancia"></div>
-                  <div class="bar-stick" style="height:${hExp}px;background:var(--danger);" title="Gasto"></div>
+                  <div class="bar-stick" style="height:${hInc}px;background:var(--positive);" title="Ingreso: ${formatMoney(d.inc, hide)}"></div>
+                  <div class="bar-stick" style="height:${hExp}px;background:var(--danger);" title="Gasto: ${formatMoney(d.exp, hide)}"></div>
                 </div>
                 <span style="font-size:11px;font-weight:600;color:var(--text-secondary);">${esc(d.label)}</span>
               </div>
             `;
           }).join('');
 
+          // Regla 50 / 30 / 20
+          const baseRule = periodIncome > 0 ? periodIncome : Math.max(1, periodExpense);
+          const pctNecesario = Math.min(100, Math.round((necesarioTotal / baseRule) * 100));
+          const pctDeseos = Math.min(100, Math.round(((ocioTotal + hormigaTotal) / baseRule) * 100));
+          const pctAhorro = periodIncome > 0 ? Math.max(0, Math.min(100, Math.round(((periodIncome - periodExpense) / periodIncome) * 100))) : 0;
+
           return `
+            <div class="filter-scroll">${periodPills}</div>
+
+            <section class="liquid-card">
+              <div class="card-visual-head" style="margin-bottom:10px;">
+                <div style="min-width:0;flex:1;">
+                  <div class="card-header-line" style="margin-bottom:4px;">
+                    <span class="card-eyebrow">Reporte Financiero</span>
+                    <button type="button" class="badge-pill badge-accent tap-spring" data-action="export-csv">Exportar Excel</button>
+                  </div>
+                  <div class="tabular" style="font-size:26px;font-weight:800;letter-spacing:-0.02em;color:${netPeriod >= 0 ? 'var(--positive)' : 'var(--danger)'};">${formatSignedMoney(netPeriod, hide)}</div>
+                  <div style="font-size:12px;color:var(--text-secondary);">Tasa de ahorro: <strong class="tabular">${savingsRate}%</strong></div>
+                </div>
+                ${renderIllus('16_reporte_financiero.jpg', 'illus-hero', 'Reporte financiero')}
+              </div>
+              <div class="hero-triple-grid">
+                <div class="mini-stat-box">
+                  <div class="mini-stat-label">Ingresos</div>
+                  <div class="mini-stat-val tabular" style="color:var(--positive);">+${formatMoney(periodIncome, hide)}</div>
+                </div>
+                <div class="mini-stat-box">
+                  <div class="mini-stat-label">Gastos</div>
+                  <div class="mini-stat-val tabular" style="color:var(--danger);">-${formatMoney(periodExpense, hide)}</div>
+                </div>
+                <div class="mini-stat-box">
+                  <div class="mini-stat-label">Ahorro Neto</div>
+                  <div class="mini-stat-val tabular">${formatSignedMoney(netPeriod, hide)}</div>
+                </div>
+              </div>
+            </section>
+
             <section class="surface-card">
-              <div class="card-header-line">
-                <span style="font-size:16px;font-weight:700;">Curva 7 días (Ganancia vs. Gasto)</span>
-                <span style="font-size:11.5px;color:var(--text-secondary);">Verde: Ingreso • Rojo: Gasto</span>
+              <div class="card-visual-head" style="margin-bottom:4px;">
+                <div style="display:flex;align-items:center;gap:11px;min-width:0;">
+                  ${renderIllus('02_distribucion_gastos.jpg', 'illus-md', 'Distribución de gastos')}
+                  <div>
+                    <div style="font-size:15.5px;font-weight:700;">Distribución de Gastos</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">En qué categorías se va tu dinero</div>
+                  </div>
+                </div>
+              </div>
+              ${donutHtml}
+            </section>
+
+            <section class="surface-card">
+              <div class="card-visual-head" style="margin-bottom:8px;">
+                <div style="display:flex;align-items:center;gap:11px;min-width:0;">
+                  ${renderIllus('06_comparativa_mensual.jpg', 'illus-md', 'Comparativa mensual')}
+                  <div>
+                    <div style="font-size:15.5px;font-weight:700;">Comparativa Mensual y 7 Días</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">Este mes vs. mes anterior</div>
+                  </div>
+                </div>
+              </div>
+              <div class="cmp-grid">
+                <div class="mini-stat-box">
+                  <div class="mini-stat-label">Ingresos este mes</div>
+                  <div class="mini-stat-val tabular" style="color:var(--positive);">${formatMoney(curMInc, hide)}</div>
+                  <div style="font-size:11px;color:var(--text-secondary);" class="tabular">${prevMInc > 0 ? (incDeltaPct >= 0 ? '+' : '') + incDeltaPct + '% vs mes pasado' : 'Mes anterior: ' + formatMoney(prevMInc, hide)}</div>
+                </div>
+                <div class="mini-stat-box">
+                  <div class="mini-stat-label">Gastos este mes</div>
+                  <div class="mini-stat-val tabular" style="color:var(--danger);">${formatMoney(curMExp, hide)}</div>
+                  <div style="font-size:11px;color:var(--text-secondary);" class="tabular">${prevMExp > 0 ? (expDeltaPct >= 0 ? '+' : '') + expDeltaPct + '% vs mes pasado' : 'Mes anterior: ' + formatMoney(prevMExp, hide)}</div>
+                </div>
               </div>
               <div class="bars-7d">${barsHtml}</div>
             </section>
 
             <section class="surface-card">
-              <div class="card-header-line">
-                <span style="font-size:16px;font-weight:700;">Radiografía de Gastos Hormiga</span>
-                <span class="badge-pill ${hormigaPct > 25 ? 'badge-danger' : 'badge-warning'} tabular">${hormigaPct}% del gasto</span>
+              <div class="card-visual-head" style="margin-bottom:6px;">
+                <div style="display:flex;align-items:center;gap:11px;min-width:0;">
+                  ${renderIllus('15_ahorro_automatico.jpg', 'illus-md', 'Regla 50 30 20')}
+                  <div>
+                    <div style="font-size:15.5px;font-weight:700;">Regla 50 / 30 / 20</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">Equilibrio ideal de tus ingresos</div>
+                  </div>
+                </div>
               </div>
-              <p style="margin:4px 0 12px;font-size:13px;color:var(--text-secondary);">
-                Este mes llevas <strong class="tabular" style="color:var(--text-primary);">${formatMoney(hormigaTotal, hide)}</strong> en gastos hormiga.
-              </p>
+              <div class="rule-bar-grid">
+                <div class="rule-bar-row">
+                  <div style="display:flex;justify-content:space-between;font-size:12.5px;">
+                    <span>Necesarios (Meta ≤ 50%)</span>
+                    <strong class="tabular">${pctNecesario}% • ${formatMoney(necesarioTotal, hide)}</strong>
+                  </div>
+                  <div class="progress-track" style="margin:2px 0 0;"><div class="progress-fill" style="width:${pctNecesario}%;background:${pctNecesario > 55 ? 'var(--warning)' : 'var(--accent)'};"></div></div>
+                </div>
+                <div class="rule-bar-row">
+                  <div style="display:flex;justify-content:space-between;font-size:12.5px;">
+                    <span>Gustos y Hormiga (Meta ≤ 30%)</span>
+                    <strong class="tabular">${pctDeseos}% • ${formatMoney(ocioTotal + hormigaTotal, hide)}</strong>
+                  </div>
+                  <div class="progress-track" style="margin:2px 0 0;"><div class="progress-fill" style="width:${pctDeseos}%;background:${pctDeseos > 35 ? 'var(--danger)' : 'var(--warning)'};"></div></div>
+                </div>
+                <div class="rule-bar-row">
+                  <div style="display:flex;justify-content:space-between;font-size:12.5px;">
+                    <span>Ahorro Neto (Meta ≥ 20%)</span>
+                    <strong class="tabular">${pctAhorro}% • ${formatMoney(Math.max(0, netPeriod), hide)}</strong>
+                  </div>
+                  <div class="progress-track" style="margin:2px 0 0;"><div class="progress-fill" style="width:${pctAhorro}%;background:var(--positive);"></div></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="surface-card">
+              <div class="card-visual-head" style="margin-bottom:8px;">
+                <div style="display:flex;align-items:center;gap:11px;min-width:0;flex:1;">
+                  ${renderIllus('05_alerta_gasto_alto.jpg', 'illus-md', 'Alerta gasto hormiga')}
+                  <div style="min-width:0;">
+                    <div style="font-size:15.5px;font-weight:700;">Radiografía Gastos Hormiga</div>
+                    <div style="font-size:12px;color:var(--text-secondary);">Impacto anual estimado: <strong class="tabular" style="color:var(--danger);">${formatMoney(hormigaAnnual, hide)}</strong></div>
+                  </div>
+                </div>
+                <span class="badge-pill ${hormigaPct > 25 ? 'badge-danger' : 'badge-warning'} tabular">${hormigaPct}%</span>
+              </div>
               <div class="hero-triple-grid">
                 <div class="mini-stat-box">
                   <div class="mini-stat-label">Hormiga</div>
@@ -3930,26 +5403,6 @@
                 <div class="mini-stat-box">
                   <div class="mini-stat-label">Ocio</div>
                   <div class="mini-stat-val tabular">${formatMoney(ocioTotal, hide)}</div>
-                </div>
-              </div>
-            </section>
-
-            <section class="surface-card">
-              <div class="card-header-line">
-                <span style="font-size:16px;font-weight:700;">Balance del Mes Actual</span>
-              </div>
-              <div class="hero-triple-grid">
-                <div class="mini-stat-box">
-                  <div class="mini-stat-label">Ingresos</div>
-                  <div class="mini-stat-val tabular" style="color:var(--positive);">+${formatMoney(monthIncome, hide)}</div>
-                </div>
-                <div class="mini-stat-box">
-                  <div class="mini-stat-label">Gastos</div>
-                  <div class="mini-stat-val tabular" style="color:var(--danger);">-${formatMoney(monthExpense, hide)}</div>
-                </div>
-                <div class="mini-stat-box">
-                  <div class="mini-stat-label">Ahorro Neto</div>
-                  <div class="mini-stat-val tabular">${formatSignedMoney(monthIncome - monthExpense, hide)}</div>
                 </div>
               </div>
             </section>
@@ -4162,6 +5615,32 @@
                 </div>
               </div>
 
+              <div class="form-group">
+                <label class="form-label">Estilo de fondo</label>
+                <div class="bg-style-grid">
+                  <button type="button" class="bg-style-btn tap-spring ${(s.bgStyle || 'aurora') === 'aurora' ? 'active' : ''}" data-action="set-bg" data-bg="aurora">
+                    <span class="bg-style-preview" style="background:linear-gradient(135deg,#3B82F6,#10B981,#6366F1);"></span>
+                    <span>Aurora</span>
+                  </button>
+                  <button type="button" class="bg-style-btn tap-spring ${s.bgStyle === 'ocean' ? 'active' : ''}" data-action="set-bg" data-bg="ocean">
+                    <span class="bg-style-preview" style="background:linear-gradient(135deg,#06B6D4,#2563EB,#14B8A6);"></span>
+                    <span>Océano</span>
+                  </button>
+                  <button type="button" class="bg-style-btn tap-spring ${s.bgStyle === 'sunset' ? 'active' : ''}" data-action="set-bg" data-bg="sunset">
+                    <span class="bg-style-preview" style="background:linear-gradient(135deg,#FB7185,#F59E0B,#D946EF);"></span>
+                    <span>Atardecer</span>
+                  </button>
+                  <button type="button" class="bg-style-btn tap-spring ${s.bgStyle === 'emerald' ? 'active' : ''}" data-action="set-bg" data-bg="emerald">
+                    <span class="bg-style-preview" style="background:linear-gradient(135deg,#10B981,#22C55E,#0D9488);"></span>
+                    <span>Esmeralda</span>
+                  </button>
+                  <button type="button" class="bg-style-btn tap-spring ${s.bgStyle === 'violet' ? 'active' : ''}" data-action="set-bg" data-bg="violet">
+                    <span class="bg-style-preview" style="background:linear-gradient(135deg,#8B5CF6,#EC4899,#4F46E5);"></span>
+                    <span>Nebulosa</span>
+                  </button>
+                </div>
+              </div>
+
               <div class="form-group" style="margin-bottom:0;">
                 <label class="form-label">Color principal o libre</label>
                 <div class="swatch-grid">
@@ -4196,13 +5675,20 @@
             ${qbsHtml}
 
             <section class="surface-card">
-              <div class="card-header-line">
-                <h2 class="section-title">8. Datos, Respaldo y Modo Offline</h2>
-                <span class="badge-pill badge-positive">${esc(this.swStatus)}</span>
+              <div class="card-visual-head" style="margin-bottom:10px;">
+                <div style="display:flex;align-items:center;gap:11px;min-width:0;flex:1;">
+                  ${renderIllus('09_fondo_emergencia.jpg', 'illus-md', 'Seguridad y respaldo offline')}
+                  <div style="min-width:0;">
+                    <div class="card-header-line" style="margin-bottom:2px;">
+                      <h2 class="section-title">8. Datos, Seguridad y Respaldo</h2>
+                      <span class="badge-pill badge-positive">${esc(this.swStatus)}</span>
+                    </div>
+                    <p style="margin:0;font-size:12px;color:var(--text-secondary);">
+                      Tus datos viven protegidos localmente en tu dispositivo (100% Offline).
+                    </p>
+                  </div>
+                </div>
               </div>
-              <p style="margin:4px 0 12px;font-size:12.5px;color:var(--text-secondary);">
-                Tus datos viven localmente en tu dispositivo (SSOT Offline-First). Exporta o importa tus copias cuando cambies de teléfono.
-              </p>
               <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
                 <button type="button" class="btn-block-secondary tap-spring" data-action="export-csv">Exportar Excel CSV</button>
                 <button type="button" class="btn-block-secondary tap-spring" data-action="export-json">Exportar JSON</button>
